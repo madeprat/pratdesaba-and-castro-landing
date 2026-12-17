@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="es" data-palette="tinta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan Antonio Pratdesaba | Experiencias Patrimoniales Inmersivas</title>
+  <meta name="description" content="Juan Antonio Pratdesaba Castro. Experiencias Patrimoniales Inmersivas: la historia de su edificio, investigada con rigor y convertida en una experiencia que se recorre en web y en realidad virtual.">
+  <link rel="canonical" href="https://prat-cas.com/juanantonio.html">
+  <meta property="og:title" content="Experiencias Patrimoniales Inmersivas · Juan Antonio Pratdesaba">
+  <meta property="og:description" content="La historia de su edificio, investigada con rigor y convertida en una experiencia inmersiva.">
+  <meta property="og:url" content="https://prat-cas.com/juanantonio.html">
+  <meta property="og:image" content="https://prat-cas.com/epi-demo.jpg">
+  <meta property="og:type" content="profile">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F1726'/%3E%3Ctext x='32' y='48' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='48' fill='%23C9A86A'%3E%26%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root,
+    [data-palette="tinta"] {
+      --bg: #0F1726;
+      --light: rgba(201, 168, 106, 0.07);
+      --text: #ECE8DF;
+      --muted: #8F99AA;
+      --accent: #C9A86A;
+      --line: rgba(236, 232, 223, 0.12);
+    }
+    [data-palette="piedra"] {
+      --bg: #13201C;
+      --light: rgba(194, 160, 96, 0.07);
+      --text: #E8E3D6;
+      --muted: #94A199;
+      --accent: #C2A060;
+      --line: rgba(232, 227, 214, 0.12);
+    }
+    [data-palette="travertino"] {
+      --bg: #E4E1DA;
+      --light: rgba(255, 255, 255, 0.55);
+      --text: #1D232B;
+      --muted: #5E646B;
+      --accent: #8A6A3A;
+      --line: rgba(29, 35, 43, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse 70% 40% at 50% 0%, var(--light), transparent 70%) no-repeat,
+        var(--bg);
+      color: var(--text);
+      font-family: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .serif {
+      font-family: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+      font-optical-sizing: auto;
+    }
+
+    a { color: inherit; }
+    a:focus-visible {
+      outline: 1px solid var(--accent);
+      outline-offset: 6px;
+    }
+
+    .wrap {
+      width: min(100% - 32px, 1040px);
+      margin: 0 auto;
+    }
+
+    /* Cabecera */
+    .top {
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 0;
+    }
+    .home {
+      font-style: italic;
+      font-size: 2.6rem;
+      line-height: 1;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Presentación */
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: clamp(40px, 6vw, 88px);
+      align-items: center;
+      padding: clamp(40px, 8vh, 80px) 0 clamp(64px, 10vh, 112px);
+    }
+
+    .portrait {
+      margin: 0;
+      animation: appear 1.4s ease-out both;
+    }
+    .portrait img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: 50% 30%;
+      filter: saturate(0.92);
+    }
+
+    .first {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 1rem;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 0;
+      font-weight: 400;
+      font-size: clamp(4rem, 9vw, 7.4rem);
+      line-height: 0.95;
+      letter-spacing: -0.015em;
+    }
+
+    .role {
+      margin: 22px 0 0;
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+    .role strong {
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .rule {
+      width: 120px;
+      height: 1px;
+      margin: 32px 0 28px;
+      background: var(--accent);
+      opacity: 0.6;
+      transform-origin: left;
+      animation: draw 1.2s .4s ease-out both;
+    }
+
+    .statement {
+      margin: 0;
+      max-width: 30ch;
+      font-style: italic;
+      font-size: clamp(1.3rem, 2.3vw, 1.7rem);
+      line-height: 1.4;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 32px;
+      margin-top: 36px;
+    }
+    .link {
+      position: relative;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 1px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s ease;
+    }
+    .link:hover::after,
+    .link:focus-visible::after { transform: scaleX(1); }
+
+    /* Secciones */
+    .block {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: clamp(32px, 6vw, 88px);
+      padding: clamp(48px, 8vh, 80px) 0;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0;
+      font-weight: 400;
+      font-size: clamp(2rem, 3.6vw, 2.8rem);
+      line-height: 1.1;
+    }
+
+    .rows {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .rows li {
+      padding: 0 0 26px;
+      margin: 0 0 26px;
+      border-bottom: 1px solid var(--line);
+    }
+    .rows li:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+    .rows h3 {
+      margin: 0 0 6px;
+      font-weight: 400;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+    .rows p {
+      margin: 0;
+      max-width: 58ch;
+      color: var(--muted);
+    }
+
+    .creds {
+      margin: 0;
+      display: grid;
+      grid-template-columns: 11rem 1fr;
+      gap: 0 28px;
+    }
+    .creds dt,
+    .creds dd {
+      margin: 0;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .creds dt {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .creds dt:last-of-type,
+    .creds dd:last-of-type { border-bottom: 0; }
+
+    /* Cita */
+    .quote {
+      margin: 0;
+      padding: clamp(64px, 11vh, 112px) 0;
+      border-top: 1px solid var(--line);
+      text-align: center;
+    }
+    .quote p {
+      margin: 0 auto;
+      max-width: 34ch;
+      font-style: italic;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      line-height: 1.35;
+    }
+
+    /* Blog y contacto */
+    .closing {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 1px solid var(--line);
+    }
+    .closing > div {
+      padding: clamp(48px, 8vh, 80px) clamp(0px, 3vw, 40px) clamp(48px, 8vh, 80px) 0;
+    }
+    .closing > div + div {
+      padding-left: clamp(24px, 4vw, 56px);
+      padding-right: 0;
+      border-left: 1px solid var(--line);
+    }
+    .closing h2 { margin-bottom: 14px; }
+    .closing p {
+      margin: 0 0 22px;
+      max-width: 44ch;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 28px;
+      padding: 28px 16px 28px;
+      border-top: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer a {
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+    footer a:hover,
+    footer a:focus-visible { color: var(--text); }
+
+    @keyframes appear {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes draw {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+
+    @media (max-width: 820px) {
+      .intro {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 36px;
+      }
+      .portrait {
+        width: min(100%, 340px);
+        margin: 0 auto;
+      }
+      .rule {
+        margin-left: auto;
+        margin-right: auto;
+        transform-origin: center;
+      }
+      .statement { margin: 0 auto; }
+      .links { justify-content: center; }
+      .block {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .closing { grid-template-columns: 1fr; }
+      .closing > div,
+      .closing > div + div {
+        padding: 48px 0;
+        border-left: 0;
+      }
+      .closing > div + div { border-top: 1px solid var(--line); }
+    }
+
+    @media (max-width: 520px) {
+      .creds { grid-template-columns: 1fr; }
+      .creds dt {
+        padding-bottom: 2px;
+        border-bottom: 0;
+      }
+      .creds dd { padding-top: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .portrait, .rule { animation: none; }
+      .link::after { transition: none; }
+    }
+  
+    /* Experiencias Patrimoniales Inmersivas */
+    .eyebrow {
+      display: block;
+      margin-bottom: 14px;
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .lead {
+      margin: 0 0 32px;
+      max-width: 56ch;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .lead strong { color: var(--text); font-weight: 500; }
+
+    .steps {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      counter-reset: step;
+    }
+    .steps li {
+      position: relative;
+      padding: 0 0 26px 64px;
+      margin: 0 0 26px;
+      border-bottom: 1px solid var(--line);
+      counter-increment: step;
+    }
+    .steps li:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+    .steps li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 0;
+      top: -2px;
+      font-family: "Bodoni Moda", Georgia, serif;
+      font-style: italic;
+      font-size: 1.7rem;
+      line-height: 1;
+      color: var(--accent);
+    }
+    .steps h3 {
+      margin: 0 0 6px;
+      font-weight: 400;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+    .steps p { margin: 0; max-width: 58ch; color: var(--muted); }
+
+    .offer {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .plan {
+      padding: 36px 28px 40px;
+      border-left: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+    .plan:first-child { border-left: 0; padding-left: 0; }
+    .plan:last-child { padding-right: 0; }
+    .plan .tier {
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .plan h3 {
+      margin: 10px 0 12px;
+      font-weight: 400;
+      font-size: 1.8rem;
+      line-height: 1.1;
+    }
+    .plan > p { margin: 0 0 18px; color: var(--muted); }
+    .plan ul {
+      margin: 0 0 24px;
+      padding: 0;
+      list-style: none;
+      flex: 1;
+    }
+    .plan li {
+      padding: 9px 0 9px 20px;
+      position: relative;
+      border-top: 1px solid var(--line);
+      font-size: 0.95rem;
+    }
+    .plan li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 1.15em;
+      width: 8px;
+      height: 1px;
+      background: var(--accent);
+    }
+    .plan .price {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .addons {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 48px;
+      margin-top: 8px;
+    }
+    .addons div {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .addons h4 {
+      margin: 0 0 4px;
+      font-weight: 500;
+      font-size: 1rem;
+    }
+    .addons p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+    .demo {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: clamp(28px, 5vw, 64px);
+      align-items: center;
+      padding: clamp(48px, 8vh, 80px) 0;
+      border-top: 1px solid var(--line);
+    }
+    .demo a.shot {
+      display: block;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+    .demo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      transition: transform .8s ease;
+    }
+    .demo a.shot:hover img { transform: scale(1.02); }
+    .demo p { margin: 0 0 18px; color: var(--muted); }
+    .demo h2 { margin-bottom: 16px; }
+
+    .langs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .langs b { color: var(--text); font-weight: 500; }
+
+    @media (max-width: 900px) {
+      .offer { grid-template-columns: 1fr; }
+      .plan, .plan:first-child, .plan:last-child {
+        border-left: 0;
+        padding: 32px 0;
+        border-top: 1px solid var(--line);
+      }
+      .plan:first-child { border-top: 0; }
+      .addons { grid-template-columns: 1fr; }
+      .demo { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="home serif" href="./" aria-label="Volver a Pratdesaba &amp; Castro">&amp;</a>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <figure class="portrait">
+        <img src="juanfoto-web.jpg" width="880" height="1100" alt="Retrato de Juan Antonio Pratdesaba Castro">
+      </figure>
+      <div>
+        <span class="first">Juan Antonio</span>
+        <h1 class="serif">Pratdesaba</h1>
+        <p class="role"><strong>Experiencias Patrimoniales Inmersivas</strong> · Historia, Universitat de València</p>
+        <div class="rule" aria-hidden="true"></div>
+        <p class="statement serif">Todo edificio guarda una historia. La investigo con rigor y la convierto en una experiencia que se puede recorrer.</p>
+        <div class="links">
+          <a class="link" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener">Ver la demo</a>
+          <a class="link" href="mailto:juanpratcastro@gmail.com?subject=Experiencias%20Patrimoniales%20Inmersivas%20%E2%80%94%20Solicitud%20de%20propuesta">Solicitar una propuesta</a>
+          <a class="link" href="https://www.linkedin.com/in/juanantonio-pratdesaba-castro-41931b438" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="propuesta">
+      <h2 id="propuesta" class="serif">Su patrimonio, en primer plano</h2>
+      <div>
+        <span class="eyebrow">Experiencias Patrimoniales Inmersivas</span>
+        <p class="lead">Muchas empresas trabajan en edificios con más de un siglo de historia: antiguas fábricas, centrales, almacenes o sedes históricas. Ese pasado es un activo de marca que casi nunca se cuenta. <strong>Lo convertimos en una experiencia inmersiva, rigurosa y a la altura de su organización</strong>, que se recorre en el navegador, en el móvil o con gafas de realidad virtual y mixta.</p>
+        <ul class="rows">
+          <li>
+            <h3 class="serif">Visitas institucionales y clientes</h3>
+            <p>Una forma memorable de recibir a clientes, socios e instituciones: la historia del lugar como carta de presentación.</p>
+          </li>
+          <li>
+            <h3 class="serif">Acogida de nuevas incorporaciones</h3>
+            <p>Que cada persona que se incorpora entienda de dónde viene el lugar en el que trabaja y qué valores lo atraviesan.</p>
+          </li>
+          <li>
+            <h3 class="serif">Aniversarios, eventos y ferias</h3>
+            <p>Una pieza central para celebraciones, jornadas de puertas abiertas, recepciones y estands, con gafas en alquiler para el evento.</p>
+          </li>
+          <li>
+            <h3 class="serif">Marca, comunicación y RSC</h3>
+            <p>Un relato que vincula el patrimonio de la ciudad con la misión de la empresa, listo para comunicación interna y externa.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="rigor">
+      <h2 id="rigor" class="serif">Rigor histórico, no decorado</h2>
+      <div>
+        <p class="lead">Lo que diferencia este servicio es el método. Cada experiencia parte de una <strong>investigación histórica documentada</strong> que dirige Juan Antonio, estudiante de Historia en la Universitat de València con Matrícula de Honor.</p>
+        <ul class="rows">
+          <li>
+            <h3 class="serif">Cada dato, con su fuente</h3>
+            <p>Archivos, hemerotecas, catálogos de patrimonio y publicaciones. Lo verificado se distingue siempre de lo que es interpretación.</p>
+          </li>
+          <li>
+            <h3 class="serif">Recreaciones honestas</h3>
+            <p>Las ambientaciones de época se identifican como recreaciones. Nunca se presentan como fotografía histórica ni se inventan hechos.</p>
+          </li>
+          <li>
+            <h3 class="serif">Discreción y confidencialidad</h3>
+            <p>Solo se representa lo que puede mostrarse: volumetría exterior y espacios comunes. Ni distribución interior sensible ni información interna sin autorización.</p>
+          </li>
+          <li>
+            <h3 class="serif">Propiedad intelectual en regla</h3>
+            <p>Imágenes, planos y marcas se usan con licencia o autorización escrita, y cada recurso de terceros se acredita.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="metodo">
+      <h2 id="metodo" class="serif">Cómo trabajamos</h2>
+      <ol class="steps">
+        <li>
+          <h3 class="serif">Investigación</h3>
+          <p>Estudio documental del edificio y de su entorno: origen, usos, transformaciones y personas que lo habitaron.</p>
+        </li>
+        <li>
+          <h3 class="serif">Guion y relato</h3>
+          <p>Una línea temporal de hitos con texto, narración y cautelas, validada con la organización antes de producir.</p>
+        </li>
+        <li>
+          <h3 class="serif">Experiencia</h3>
+          <p>Maqueta 3D del edificio, ambientación de cada época, narración con subtítulos y versión para gafas de realidad virtual y mixta.</p>
+        </li>
+        <li>
+          <h3 class="serif">Puesta en marcha</h3>
+          <p>Publicación, códigos QR en el propio edificio, configuración de las gafas y una primera visita guiada con su equipo.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <section class="wrap" aria-labelledby="modalidades">
+    <div class="block" style="border-bottom:0; padding-bottom:32px">
+      <h2 id="modalidades" class="serif">Modalidades</h2>
+      <p class="lead" style="margin:0">Cada edificio es distinto, por eso cada propuesta se cotiza a medida. Estas son las tres formas de empezar.</p>
+    </div>
+    <div class="offer">
+      <article class="plan">
+        <span class="tier">Esencial</span>
+        <h3 class="serif">Historia digital</h3>
+        <p>La historia del edificio, accesible desde cualquier navegador y móvil.</p>
+        <ul>
+          <li>Investigación histórica documentada</li>
+          <li>Línea temporal con relato y fuentes</li>
+          <li>Maqueta 3D conceptual del edificio</li>
+          <li>Códigos QR para el propio edificio</li>
+        </ul>
+        <span class="price">Presupuesto a medida</span>
+      </article>
+      <article class="plan">
+        <span class="tier">Inmersiva</span>
+        <h3 class="serif">Experiencia completa</h3>
+        <p>Todo lo esencial, más la experiencia espacial en gafas.</p>
+        <ul>
+          <li>Versión para gafas de realidad virtual y mixta</li>
+          <li>Narración y subtítulos por hito</li>
+          <li>Ambientaciones de época</li>
+          <li>Modo visita guiada y modo recepción</li>
+        </ul>
+        <span class="price">Presupuesto a medida</span>
+      </article>
+      <article class="plan">
+        <span class="tier">Evento</span>
+        <h3 class="serif">Renting de gafas</h3>
+        <p>Gafas preparadas con su experiencia para una jornada concreta.</p>
+        <ul>
+          <li>Equipos configurados y listos para usar</li>
+          <li>Montaje, higiene y carga de los equipos</li>
+          <li>Acompañamiento durante el evento</li>
+          <li>Por jornada y número de equipos</li>
+        </ul>
+        <span class="price">Se cotiza por jornada</span>
+      </article>
+    </div>
+    <div class="addons">
+      <div>
+        <h4>Visita guiada en persona</h4>
+        <p>Juan Antonio conduce la experiencia ante sus invitados, en el propio edificio.</p>
+      </div>
+      <div>
+        <h4>Versión multilingüe</h4>
+        <p>Relato y subtítulos en castellano, valenciano, inglés y francés.</p>
+      </div>
+      <div>
+        <h4>Maqueta a partir de documentación</h4>
+        <p>Modelo exterior más fiel a partir de fotografías y planos autorizados por la organización.</p>
+      </div>
+      <div>
+        <h4>Narración profesional</h4>
+        <p>Voz grabada y ambientación sonora a medida.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap demo" aria-labelledby="demo">
+    <a class="shot" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener" aria-label="Abrir la demo La Centrifugadora">
+      <img src="epi-demo.jpg" width="1208" height="510" alt="Demo La Centrifugadora: maqueta 3D del edificio y ficha del hito de 1905">
+    </a>
+    <div>
+      <span class="eyebrow">Demo</span>
+      <h2 class="serif">La Centrifugadora</h2>
+      <p>Un edificio industrial de principios del siglo XX en el Grao de Valencia, contado en ocho hitos: de la llegada de la electricidad a su vida actual. Funciona en el navegador y en gafas Meta Quest, con tres ventanas flotantes, narración y ambientación de cada época.</p>
+      <p>Proyecto independiente basado en fuentes públicas.</p>
+      <a class="link" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener">Abrir la demo</a>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <section class="block" aria-labelledby="trayectoria">
+      <h2 id="trayectoria" class="serif">Trayectoria</h2>
+      <ul class="rows">
+        <li>
+          <h3 class="serif">Grado en Historia</h3>
+          <p>Universitat de València, desde 2025. Primer curso completado con Matrícula de Honor.</p>
+        </li>
+        <li>
+          <h3 class="serif">Rutas históricas por Valencia</h3>
+          <p>Desde 2024 diseña y conduce recorridos por la Almoina, la Catedral, las Torres de Serranos y Quart y la Plaza de la Virgen para pequeños grupos de visitantes internacionales, adaptando el relato a cada público.</p>
+        </li>
+        <li>
+          <h3 class="serif">Atención a visitantes internacionales</h3>
+          <p>Temporada 2026 de cara al público en Cerler (Huesca), atendiendo a clientela de muchos países en su propio idioma.</p>
+        </li>
+        <li>
+          <h3 class="serif">Congresos y voluntariado</h3>
+          <p>Organización en ExpoITSM 2022 (itSMF España) y voluntariado en la emergencia de la DANA de 2024. Representó a su centro en la Olimpiada de Filosofía 2024.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block" aria-labelledby="idiomas">
+      <h2 id="idiomas" class="serif">Idiomas</h2>
+      <ul class="langs">
+        <li><b>Castellano</b> nativo</li>
+        <li><b>Valenciano</b> B1</li>
+        <li><b>Inglés</b> B1</li>
+        <li><b>Francés</b> A2</li>
+      </ul>
+    </section>
+  </section>
+
+  <blockquote class="quote">
+    <div class="wrap">
+      <p class="serif">«Un edificio histórico no es solo un lugar de trabajo: es un archivo que se puede recorrer.»</p>
+    </div>
+  </blockquote>
+
+  <section class="wrap closing">
+    <div>
+      <h2 class="serif">Ver la demo</h2>
+      <p>Recorra La Centrifugadora en el navegador o en gafas Meta Quest y descubra cómo podría contarse la historia de su sede.</p>
+      <a class="link" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener">Abrir La Centrifugadora</a>
+    </div>
+    <div>
+      <h2 class="serif">Hablemos</h2>
+      <p>Cuéntenos qué edificio tiene y para qué quiere la experiencia. Le enviaremos una propuesta a medida, con el renting de gafas si lo necesita.</p>
+      <a class="link" href="mailto:juanpratcastro@gmail.com?subject=Experiencias%20Patrimoniales%20Inmersivas%20%E2%80%94%20Solicitud%20de%20propuesta">Solicitar una propuesta</a>
+    </div>
+  </section>
+
+  <footer>
+    <span>&copy; 2026 Juan Antonio Pratdesaba Castro</span>
+    <a href="./">Pratdesaba &amp; Castro</a>
+    <a href="proyectos.html">Proyectos</a>
+  </footer>
+</body>
+</html>
