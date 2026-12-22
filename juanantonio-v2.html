@@ -3,56 +3,337 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Experiencias patrimoniales inmersivas en Valencia | Juan Antonio Pratdesaba</title>
-  <meta name="description" content="Investigación histórica, visitas virtuales 3D y realidad virtual para edificios históricos, sedes empresariales y patrimonio industrial en Valencia. Conoce La Centrifugadora y solicita una propuesta.">
-  <!-- Review copies: remove noindex and update canonical/hreflang only when approved for permanent publication. -->
+  <title>Experiencias Patrimoniales Inmersivas | Juan Antonio Pratdesaba Castro</title>
+  <meta name="description" content="Investigación histórica y realidad mixta para sedes corporativas emblemáticas. Experiencias patrimoniales a medida en Valencia y demostraciones privadas en WebXR y Meta Quest.">
   <meta name="robots" content="noindex,follow">
-  <meta name="theme-color" content="#0f1726">
+  <meta name="theme-color" content="#0B0D10">
   <link rel="canonical" href="https://prat-cas.com/juanantonio-v2.html">
-  <link rel="alternate" hreflang="es" href="https://prat-cas.com/juanantonio-v2.html">
-  <link rel="alternate" hreflang="en" href="https://prat-cas.com/juanantonio-v2-en.html">
-  <meta property="og:title" content="Experiencias patrimoniales inmersivas en Valencia | Juan Antonio Pratdesaba">
-  <meta property="og:description" content="Investigación histórica, visitas virtuales 3D y realidad virtual para edificios históricos, sedes empresariales y patrimonio industrial en Valencia. Conoce La Centrifugadora y solicita una propuesta.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="El pasado de su sede, vivido en tiempo real.">
+  <meta property="og:description" content="Investigación histórica y realidad mixta para el patrimonio corporativo.">
   <meta property="og:url" content="https://prat-cas.com/juanantonio-v2.html">
   <meta property="og:image" content="https://prat-cas.com/epi-demo.jpg">
-  <meta property="og:image:alt" content="La Centrifugadora · demo 3D">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_ES">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F1726'/%3E%3Ctext x='32' y='48' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='48' fill='%23C9A86A'%3E%26%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0D10'/%3E%3Ctext x='32' y='48' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='48' fill='%23BDA580'%3E%26%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="epi-v2.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Experiencias patrimoniales inmersivas","serviceType":"Experiencias patrimoniales inmersivas","description":"Investigación histórica, visitas virtuales 3D y realidad virtual para edificios históricos, sedes empresariales y patrimonio industrial en Valencia. Conoce La Centrifugadora y solicita una propuesta.","provider":{"@type":"Person","name":"Juan Antonio Pratdesaba Castro","sameAs":["https://www.linkedin.com/in/juanantonio-pratdesaba-castro-41931b438"]},"areaServed":{"@type":"Place","name":"Valencia, España"},"url":"https://prat-cas.com/juanantonio-v2.html","inLanguage":"es"}</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Experiencias Patrimoniales Inmersivas","serviceType":"Investigación histórica y experiencias patrimoniales en realidad mixta","provider":{"@type":"Person","name":"Juan Antonio Pratdesaba Castro","sameAs":"https://www.linkedin.com/in/juanantonio-pratdesaba-castro-41931b438"},"areaServed":{"@type":"Place","name":"Valencia, España"},"url":"https://prat-cas.com/juanantonio-v2.html"}</script>
+  <style>
+    :root{color-scheme:dark;--bg:#0B0D10;--ivory:#F3EFE6;--muted:#AFB1B4;--bronze:#BDA580;--cyan:#83CDD4;--line:#FFFFFF20;--surface:#121519;--serif:"Cormorant Garamond",Georgia,serif;--sans:Inter,"Helvetica Neue",Arial,sans-serif}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:32px}
+    body{margin:0;background:var(--bg);color:var(--ivory);font:400 16px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+    h1,h2,h3,p,figure,blockquote{margin:0}
+    h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:-.025em}
+    a{color:inherit;text-underline-offset:5px}
+    button,input{font:inherit}
+    button,a,input{-webkit-tap-highlight-color:transparent}
+    a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:5px}
+    img,video{display:block;width:100%;height:auto}
+    [hidden]{display:none!important}
+    .wrap{width:min(1120px,calc(100% - 72px));margin-inline:auto}
+    .skip{position:absolute;top:-100px;left:8px;z-index:9;background:var(--ivory);color:var(--bg);padding:10px}
+    .skip:focus{top:8px}
+    .header{border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:40px;padding:24px 0}
+    .brand{display:flex;align-items:center;gap:15px;text-decoration:none}
+    .brand-mark{font:italic 3rem/.8 var(--serif);color:var(--bronze)}
+    .brand-text{font-size:.77rem;line-height:1.42;letter-spacing:.025em}
+    .brand-text strong{font-weight:500}
+    .brand-text span{display:block;color:var(--muted);font-size:.69rem}
+    .navlinks{display:flex;gap:29px;align-items:center;white-space:nowrap}
+    .navlinks a{color:var(--muted);font-size:.78rem;text-decoration:none;transition:color .2s}
+    .navlinks a:hover{color:var(--ivory)}
+    .eyebrow{display:block;color:var(--bronze);font-size:.71rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;line-height:1.5;margin-bottom:19px}
+    .hero{position:relative;overflow:hidden;padding:clamp(85px,12vw,166px) 0 clamp(80px,11vw,142px);background:radial-gradient(ellipse at 87% 35%,#18333725 0%,transparent 53%)}
+    .hero h1{font-size:clamp(3.65rem,7.8vw,7.7rem);line-height:.96;letter-spacing:-.037em;max-width:1060px}
+    .hero h1 em{display:block;font-weight:400;color:var(--bronze)}
+    .hero .intro{color:#C1C1BF;max-width:720px;font-size:clamp(1rem,1.8vw,1.17rem);line-height:1.75;margin-top:30px}
+    .cta{display:inline-flex;justify-content:center;align-items:center;gap:20px;min-height:53px;padding:15px 25px;border:1px solid var(--bronze);background:var(--bronze);color:var(--bg);font-size:.85rem;font-weight:600;text-align:center;text-decoration:none;cursor:pointer;line-height:1.35;transition:background .22s,border-color .22s}
+    .cta:hover{background:#DACAAB;border-color:#DACAAB}
+    .cta:disabled{opacity:.55;cursor:default}
+    .hero .cta{margin-top:37px}
+    .section{border-top:1px solid var(--line);padding:clamp(65px,8.5vw,110px) 0}
+    .section h2{font-size:clamp(2.5rem,5vw,4.35rem)}
+    .manifesto{display:grid;grid-template-columns:1fr 1.65fr;gap:80px;align-items:start}
+    .manifesto h2{font-size:clamp(2.6rem,4.8vw,4rem)}
+    .manifesto-copy{font-size:1.05rem;color:#C4C5C6;max-width:650px}
+    .manifesto-copy p+p{margin-top:25px}
+    .manifesto-copy .manifesto-closing{font-family:var(--serif);font-size:clamp(1.7rem,2.7vw,2.25rem);line-height:1.25;color:var(--ivory)}
+    .manifesto-copy .manifesto-closing strong{font-weight:500;color:var(--bronze)}
+    .case-head{display:grid;grid-template-columns:1.2fr 1fr;gap:65px;align-items:end;margin-bottom:35px}
+    .case-head p{color:var(--muted);font-size:.98rem;line-height:1.7}
+    .case-head .eyebrow{color:var(--cyan)}
+    .film{position:relative;background:#050609;border:1px solid #FFFFFF29;overflow:hidden;aspect-ratio:16/8.6}
+    .film video{width:100%;height:100%;object-fit:cover}
+    .film-control{position:absolute;bottom:15px;right:15px;min-height:42px;padding:8px 14px;background:#0B0D10E8;border:1px solid #FFFFFF50;color:var(--ivory);font-size:.75rem;cursor:pointer}
+    .film-control:hover{border-color:var(--cyan)}
+    .case-caption{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-top:13px;font-size:.73rem;line-height:1.6;color:var(--muted)}
+    .case-caption a{white-space:nowrap}
+    .case-bottom{display:flex;justify-content:space-between;align-items:center;gap:25px;margin-top:25px}
+    .case-bottom p{max-width:70ch;font-size:.79rem;line-height:1.55;color:var(--muted)}
+    .xr-link{color:var(--cyan);white-space:nowrap;text-decoration:none;font-size:.85rem;font-weight:500;border-bottom:1px solid #83CDD46D;padding-bottom:5px}
+    .xr-link:hover{border-color:var(--cyan)}
+    .format-head{max-width:750px;margin-bottom:42px}
+    .format-head p,.method-head p{margin-top:17px;color:var(--muted);max-width:650px;font-size:.97rem}
+    .formats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line)}
+    .format{padding:30px 28px 32px;border-left:1px solid var(--line);display:flex;flex-direction:column;align-items:start}
+    .format:first-child{padding-left:0;border-left:0}
+    .format:last-child{padding-right:0}
+    .roman{font-family:var(--serif);font-size:1.62rem;line-height:1;color:var(--bronze);font-weight:500}
+    .format h3{margin:15px 0 15px;font-size:clamp(1.7rem,2.6vw,2.42rem)}
+    .format .benefit{font-family:var(--serif);font-size:1.42rem;line-height:1.23;color:var(--ivory);font-style:italic;margin-bottom:14px}
+    .format .summary{font-size:.91rem;line-height:1.72;color:var(--muted)}
+    .format .includes{margin-top:auto;padding-top:24px;font-size:.77rem;line-height:1.68;color:#B1ABA2}
+    .includes b{font-weight:500;color:var(--bronze);display:block;text-transform:uppercase;letter-spacing:.1em;font-size:.7rem;margin-bottom:4px}
+    .format-close{margin-top:26px;color:var(--muted);font-size:.91rem}
+    .format-close strong{color:var(--ivory);font-weight:500}
+    .method-head{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:60px;margin-bottom:38px}
+    .method-head p{margin:0}
+    .phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+    .phase{border-top:1px solid #BDA58090;padding-top:24px}
+    .phase h3{font-size:clamp(1.65rem,2.5vw,2.15rem);margin:13px 0 11px}
+    .phase p{font-size:.91rem;color:var(--muted);line-height:1.7}
+    .authority{display:grid;grid-template-columns:275px 1fr;align-items:center;gap:clamp(40px,7vw,100px)}
+    .portrait{position:relative;overflow:hidden}
+    .portrait img{aspect-ratio:4/5;object-fit:cover;object-position:center 25%;filter:saturate(.67)}
+    .authority-copy{max-width:700px}
+    .authority-copy h2{margin-bottom:20px}
+    .authority-copy .person{font:500 clamp(1.8rem,3.2vw,2.7rem)/1.13 var(--serif);letter-spacing:-.015em}
+    .authority-copy .role{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze);margin:9px 0 19px;line-height:1.6}
+    .authority-copy .bio{font-size:.96rem;line-height:1.74;color:var(--muted)}
+    .authority-copy blockquote{margin-top:22px;border-left:1px solid var(--bronze);padding-left:18px;font:italic 400 1.34rem/1.35 var(--serif);color:var(--ivory)}
+    .contact{display:grid;grid-template-columns:1fr 1.13fr;gap:clamp(38px,7vw,90px);align-items:start}
+    .contact h2{margin-bottom:22px;max-width:13ch}
+    .contact-intro{max-width:37ch;color:var(--muted);font-size:.98rem;line-height:1.75}
+    .fields{display:grid;grid-template-columns:1fr 1fr;gap:22px 18px}
+    .field{display:flex;flex-direction:column;gap:7px;min-width:0}
+    .field label{font-size:.78rem;color:#D2CFC8}
+    .field input{width:100%;min-width:0;border:1px solid #FFFFFF3C;background:var(--surface);color:var(--ivory);padding:12px 13px;border-radius:0;min-height:49px;font-size:.91rem}
+    .field input::placeholder{color:#85898E}
+    .field input:focus{border-color:var(--bronze)}
+    .contact form .cta{margin-top:26px;width:100%}
+    .privacy{margin-top:13px;color:var(--muted);font-size:.73rem;line-height:1.6}
+    .form-mode{margin-top:13px;color:var(--bronze);font-size:.73rem;line-height:1.6}
+    .form-status{margin-top:12px;font-size:.83rem;color:var(--ivory)}
+    .form-status:empty{display:none}
+    .draft{margin:13px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;background:var(--surface);border:1px solid var(--line);padding:12px;font:400 .82rem/1.5 var(--sans);color:var(--ivory)}
+    .form-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:13px}
+    .form-actions a,.form-actions button{background:transparent;border:0;border-bottom:1px solid var(--bronze);padding:5px 0;color:var(--bronze);font-size:.79rem;cursor:pointer;text-decoration:none}
+    .footer{border-top:1px solid var(--line);color:#909296;font-size:.75rem;padding:29px 0}
+    .footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .footer-links{display:flex;gap:23px}
+    .footer a{text-decoration:none}
+    .footer a:hover{color:var(--ivory)}
+    @media(max-width:900px){
+      .wrap{width:min(100% - 48px,1120px)}
+      .hero{padding:90px 0 96px}
+      .manifesto,.case-head,.method-head{grid-template-columns:1fr;gap:22px}
+      .manifesto-copy{max-width:670px}
+      .case-head{margin-bottom:29px}
+      .formats{grid-template-columns:1fr;border-top:0;border-bottom:1px solid var(--line)}
+      .format,.format:first-child,.format:last-child{border-left:0;border-top:1px solid var(--line);padding:26px 0}
+      .format{display:grid;grid-template-columns:36px 1fr;column-gap:18px}
+      .format h3{margin:0 0 8px;grid-column:2}
+      .format .roman{grid-row:1/5}
+      .format .benefit,.format .summary,.format .includes{grid-column:2}
+      .format .includes{padding-top:15px}
+      .phases{gap:20px}
+      .authority{grid-template-columns:220px 1fr;gap:30px}
+      .contact{grid-template-columns:1fr;gap:32px}
+      .contact h2{max-width:none}
+      .contact-intro{max-width:55ch}
+    }
+    @media(max-width:540px){
+      .wrap{width:calc(100% - 36px)}
+      .nav{padding:20px 0;gap:12px}
+      .brand{gap:9px}
+      .brand-mark{font-size:2.4rem}
+      .brand-text{font-size:.7rem}
+      .brand-text span{font-size:.61rem}
+      .navlinks{gap:13px}
+      .navlinks a{font-size:.7rem}
+      .navlinks a:last-child{display:none}
+      .hero{padding:76px 0 73px}
+      .hero h1{font-size:clamp(3.1rem,10.5vw,4.5rem);line-height:.99}
+      .hero h1 em{margin-top:5px}
+      .hero .intro{margin-top:24px}
+      .hero .cta{margin-top:30px}
+      .case-bottom,.case-caption{flex-direction:column;gap:13px;align-items:flex-start}
+      .film{aspect-ratio:16/10}
+      .film-control{bottom:8px;right:8px;min-height:36px;font-size:.68rem}
+      .phases{grid-template-columns:1fr;gap:24px}
+      .phase{padding-top:18px}
+      .authority{grid-template-columns:1fr;gap:28px}
+      .portrait{width:min(60%,240px)}
+      .authority-copy h2{margin-bottom:16px}
+      .fields{grid-template-columns:1fr;gap:15px}
+      .footer-inner{flex-direction:column;gap:10px}
+      .section{padding:59px 0}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
 </head>
 <body>
-<a class="skip" href="#main">Saltar al contenido</a>
-<header><div class="wrap top">
-  <a class="brand" href="juanantonio-v2.html" aria-label="Experiencias patrimoniales inmersivas"><span class="mark" aria-hidden="true">&amp;</span><span>Juan Antonio<br><strong>Pratdesaba</strong></span></a>
-  <nav class="nav" aria-label="Navegación principal">
-    <a class="hide-mobile" href="juanantonio-v2.html#demo">La experiencia</a><a class="hide-mobile" href="juanantonio-v2.html#modalidades">Modalidades</a><a class="hide-mobile" href="juanantonio-v2.html#metodo">Método</a>
-    <a class="language" href="juanantonio-v2-en.html" lang="en" hreflang="en" aria-label="English version">EN</a>
-    <a class="btn compact" href="juanantonio-v2.html#contacto">Solicitar propuesta</a>
-  </nav>
-</div></header>
-<main id="main" class="wrap">
-<section class="hero"><div><span class="eyebrow">Experiencias patrimoniales inmersivas</span><h1>La historia de su edificio, <em>una experiencia que se recorre.</em></h1><p class="lead">Transformamos el patrimonio industrial, las sedes históricas y los edificios singulares en experiencias digitales y de realidad virtual, a partir de una investigación histórica documentada.</p><div class="actions"><a class="btn" href="#contacto" >Solicitar propuesta</a><a class="btn secondary" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener noreferrer">Ver la demo</a></div><p class="who"><strong>Juan Antonio Pratdesaba Castro</strong> · estudiante de Historia, Universitat de València</p></div><figure class="visual"><a href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener noreferrer" aria-label="Abrir experiencia"><img src="epi-demo.jpg" width="1208" height="510" alt="Interfaz real de la demo: maqueta conceptual 3D y ficha de un hito de 1905"><span class="play"><span aria-hidden="true">▶</span> Ver la demo</span></a><figcaption><span>La Centrifugadora · demo independiente</span><span>Web / RV / RM</span></figcaption></figure></section>
-<div class="metrics" aria-label="Datos de la demo"><div class="metric"><b>8</b><span>hitos de la demo</span></div><div class="metric"><b>1905–hoy</b><span>recorrido narrativo</span></div><div class="metric"><b>3</b><span>formatos: web, RV y RM</span></div></div>
-<section class="section" id="demo"><div class="case"><div><span class="eyebrow">Caso demostrativo · Valencia</span><h2>La Centrifugadora</h2><p>Una antigua edificación industrial del Grao de Valencia, narrada en ocho hitos: de la electrificación de la ciudad a la cultura digital actual.</p><p>La experiencia combina una maqueta exterior conceptual, una línea temporal con fuentes, narración con subtítulos y recreaciones ambientales identificadas como tales. Proyecto independiente, sin vinculación con las empresas mencionadas.</p><div class="actions"><a class="btn" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener noreferrer">Abrir experiencia</a><a class="btn secondary" href="https://madeprat.github.io/s2-edificio-del-tiempo/?vistaRV" target="_blank" rel="noopener noreferrer">Vista de RV en navegador</a></div><div class="actions"><a class="textlink" href="epi-lacentrifugadora.html" >Ver el caso y sus fuentes</a><a class="textlink" href="#contacto" >Solicitar propuesta</a></div><div class="qr-area"><a class="qr-plate" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener noreferrer" aria-label="Abrir experiencia"><b>La Centrifugadora</b><img src="epi-qr.svg" width="145" height="145" loading="lazy" alt="QR funcional: abre la demo de La Centrifugadora"><span>Escanee para explorar</span></a><div><h3>Escanee y recorra la historia</h3><p>Ejemplo de señalética para un edificio: este QR abre la demo real en el móvil o las gafas. La pieza física se diseñaría para cada sede.</p></div></div></div><figure class="visual"><video controls playsinline preload="none" poster="https://madeprat.github.io/s2-edificio-del-tiempo/assets/img/1921.jpg" aria-label="Muestra de una recreación de época (1921). Generada con IA; no es una grabación histórica ni una grabación desde las gafas."><source src="https://madeprat.github.io/s2-edificio-del-tiempo/assets/video/1921-pelicula.mp4" type="video/mp4"></video><figcaption class="clip-caption">Muestra de una recreación de época (1921). Generada con IA; no es una grabación histórica ni una grabación desde las gafas.</figcaption></figure></div><div class="case-details"><div><h3>Investigación trazable</h3><p>Cada hito incorpora una fuente y una nota que distingue hechos documentados, contexto e interpretación.</p></div><div><h3>Experiencia espacial</h3><p>La demo contempla tres ventanas flotantes, visita guiada y libre, realidad virtual y mixta mediante WebXR. La compatibilidad final se valida en cada dispositivo.</p></div></div></section>
-<section class="section"><div class="section-head"><h2>Un patrimonio que aporta valor</h2><p>Para organizaciones que quieren contar su historia de forma memorable y con rigor, dentro y fuera de su sede.</p></div><div class="grid"><article class="card"><h3>Visitas institucionales</h3><p>Reciba a clientes, socios e instituciones con un relato que haga tangible la identidad del lugar.</p></article><article class="card"><h3>Acogida y comunicación</h3><p>Conecte a las nuevas incorporaciones con la historia de su sede, sus valores y su entorno.</p></article><article class="card"><h3>Eventos y aniversarios</h3><p>Ofrezca una experiencia memorable en puertas abiertas, ferias y celebraciones, con equipos si los necesita.</p></article></div></section>
-<section class="section" id="modalidades"><div class="section-head"><h2>Elija cómo empezar</h2><p>El alcance se adapta al edificio, a la documentación disponible y al uso previsto. Se acuerdan entregables y presupuesto antes de iniciar el trabajo.</p></div><div class="grid"><article class="card flex"><span class="eyebrow">Esencial</span><h3>Historia digital</h3><p>Una experiencia accesible desde navegador y móvil.</p><ul><li>Investigación y cronología con fuentes</li><li>Maqueta 3D conceptual</li><li>Publicación web y códigos QR</li></ul><p class="price">Presupuesto según alcance</p><div class="actions"><a class="btn secondary" href="#contacto" data-interest="Historia digital">Solicitar propuesta</a></div></article><article class="card flex feature"><span class="eyebrow">Inmersiva</span><h3>Experiencia completa</h3><p>Una visita espacial para descubrir el patrimonio.</p><ul><li>Todo lo esencial</li><li>Narración, subtítulos y escenas de época</li><li>Versión para realidad virtual y mixta</li><li>Visita guiada y modo recepción</li></ul><p class="price">Presupuesto según alcance</p><div class="actions"><a class="btn" href="#contacto" data-interest="Experiencia inmersiva">Solicitar propuesta</a></div></article><article class="card flex"><span class="eyebrow">Evento</span><h3>Renting de gafas</h3><p>Equipos preparados para una jornada concreta.</p><ul><li>Configuración y montaje</li><li>Higiene y carga</li><li>Acompañamiento durante el evento</li></ul><p class="price">Cotización por jornada y número de equipos</p><div class="actions"><a class="btn secondary" href="#contacto" data-interest="Renting de gafas">Solicitar propuesta</a></div></article></div>
-<div class="bridge"><div><h3>Estudio histórico inicial</h3><p>Si todavía no necesita una experiencia 3D, empiece por la investigación. Una primera fase de alcance cerrado para decidir con evidencias si conviene avanzar.</p></div><div><ul><li>Informe documental y fuentes disponibles</li><li>Línea temporal digital de hitos</li><li>Identificación de vacíos y recomendación de alcance</li></ul><div class="actions"><a class="btn secondary" href="#contacto" data-interest="Estudio histórico inicial">Consultar el estudio inicial</a></div></div></div><div class="case-details"><div style="grid-column:1/-1"><h3>Opciones complementarias</h3><p>Visita guiada presencial · narración profesional · versiones multilingües · maqueta exterior basada en fotografías y planos autorizados.</p></div></div></section>
-<section class="section" id="metodo"><div class="section-head"><h2>De la investigación a la experiencia</h2><p>El rigor histórico es el punto de partida. La tecnología sirve para contar la historia, no para sustituirla.</p></div><div class="steps"><article class="step"><h3>Investigar</h3><p>Revisamos documentación, archivos, hemerotecas y patrimonio. Señalamos contradicciones y lagunas.</p></article><article class="step"><h3>Validar el relato</h3><p>Construimos el guion y acordamos con la organización qué se cuenta y qué se puede mostrar.</p></article><article class="step"><h3>Producir</h3><p>Modelamos el exterior, recreamos ambientes identificados y preparamos narración, subtítulos y navegación.</p></article><article class="step"><h3>Publicar y acompañar</h3><p>Entregamos la web y los QR; configuramos dispositivos y validamos el funcionamiento previsto.</p></article></div><div class="actions"><a class="textlink" href="epi-lacentrifugadora.html" >Ver el caso y sus fuentes</a></div></section>
-<section class="section" id="trayectoria"><div class="profile"><figure><img src="juanfoto-web.jpg" width="880" height="1100" alt="Juan Antonio Pratdesaba Castro" loading="lazy"></figure><div><h2>Juan Antonio Pratdesaba Castro</h2><p>Estudiante de Historia en la Universitat de València desde 2025, con Matrícula de Honor en el primer curso. Desde 2024 diseña y conduce rutas históricas por Valencia para pequeños grupos de visitantes internacionales.</p><p>Combina investigación histórica, comunicación adaptada a cada público y nuevas formas de difusión patrimonial. Experiencia de atención a público internacional en Cerler durante la temporada 2026.</p><p class="bio-lines">Castellano nativo · valenciano B1 · inglés B1 · francés A2. Los relatos y subtítulos de los proyectos se pueden preparar en cuatro idiomas.</p><div class="actions"><a class="textlink" href="https://www.linkedin.com/in/juanantonio-pratdesaba-castro-41931b438" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div></div></section>
-<section class="section" id="faq"><div class="faq"><div><h2>Antes de decidir</h2><p>Respuestas a las preguntas habituales de una organización que estudia incorporar una experiencia patrimonial.</p></div><div><details><summary>¿Cuánto cuesta?</summary><p>Depende de la disponibilidad de fuentes, el número de hitos y escenas, el detalle de la maqueta, los idiomas, los equipos y el acompañamiento. El estudio histórico inicial permite acotar una primera fase; el renting se cotiza por jornada y número de gafas. Se facilita un presupuesto antes de empezar.</p></details><details><summary>¿Necesitamos gafas?</summary><p>No. La modalidad digital se recorre en un navegador o móvil. La realidad virtual y mixta requiere gafas y navegador compatibles con WebXR; verificamos el dispositivo antes de su puesta en marcha.</p></details><details><summary>¿Qué información debemos aportar?</summary><p>Nombre y ubicación del edificio, objetivo de la experiencia y documentación autorizada disponible. No se requieren planos internos sensibles: la maqueta puede ser una volumetría exterior conceptual.</p></details><details><summary>¿Es una reconstrucción histórica exacta?</summary><p>No necesariamente. Se diferencian los hechos acreditados, las interpretaciones y las recreaciones visuales. Los materiales de terceros se usan con autorización o licencia cuando proceda.</p></details><details><summary>¿En qué idiomas estará disponible?</summary><p>La narración y los subtítulos se pueden contratar en castellano, valenciano, inglés y francés; el alcance lingüístico se define en cada propuesta.</p></details></div></div></section>
-<section class="section" id="contacto"><div class="contact"><div><span class="eyebrow">Contacto</span><h2>Hablemos de su edificio</h2><p>Cuéntenos, en pocas líneas, qué edificio quiere dar a conocer y con qué objetivo. Le responderemos para concretar el alcance de una propuesta.</p><p>También puede contactar directamente con Juan Antonio.</p><div class="contact-links"><a class="textlink" href="mailto:juanpratcastro@gmail.com" data-contact-email>juanpratcastro@gmail.com</a><a class="textlink" href="https://www.linkedin.com/in/juanantonio-pratdesaba-castro-41931b438" target="_blank" rel="noopener noreferrer">LinkedIn · Juan Antonio</a><a class="textlink" hidden data-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp Business</a></div></div>
-<div><form id="proposal-form" method="post">
-<div class="fields">
-<div class="field"><label for="field-0">Nombre</label><input id="field-0" type="text" name="name" autocomplete="name" required maxlength="160" placeholder="Su nombre"></div><div class="field"><label for="field-1">Correo de contacto</label><input id="field-1" type="email" name="email" autocomplete="email" required maxlength="254" placeholder="nombre@empresa.es"></div><div class="field"><label for="field-2">Empresa u organización</label><input id="field-2" type="text" name="organization" autocomplete="organization" required maxlength="160" placeholder="Nombre de la organización"></div><div class="field"><label for="field-3">Edificio / ubicación</label><input id="field-3" type="text" name="building"  required maxlength="160" placeholder="Ej. antigua fábrica, Valencia"></div><div class="field full"><label for="field-4">Objetivo de la experiencia</label><textarea id="field-4" name="goal" required maxlength="2000" placeholder="Visitas, acogida, evento, relato histórico…"></textarea></div>
-<label class="trap" aria-hidden="true">Leave empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
-</div><p class="form-note" id="form-mode">El formulario está en modo borrador mientras se activa el servicio de envío. Puede copiar el texto preparado o enviarlo desde su correo. No se transmiten datos al completar estos campos.</p><p class="form-note">Utilizaremos los datos de contacto únicamente para atender su consulta. No incluya información confidencial ni datos sensibles.</p>
-<button class="btn" type="submit" id="send-proposal" disabled>Preparar solicitud</button>
-<p class="status" id="form-status" role="status" aria-live="polite"></p><pre class="draft" id="form-draft" hidden></pre><div class="actions"><button type="button" class="btn secondary" id="copy-proposal" hidden>Copiar solicitud</button><a class="btn secondary" id="open-draft" hidden>Abrir correo</a></div>
-<noscript><p class="small">Para preparar la solicitud hace falta JavaScript. También puede escribir directamente al correo indicado.</p></noscript></form></div></div></section>
-</main><footer><div class="wrap footer-inner"><span>© 2026 Juan Antonio Pratdesaba Castro</span><a href="./">Pratdesaba &amp; Castro</a><a href="epi-lacentrifugadora.html">Caso La Centrifugadora</a><a href="https://www.linkedin.com/in/juanantonio-pratdesaba-castro-41931b438" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="juanantonio.html">Versión original</a></div></footer><script src="epi-v2.js" defer></script></body></html>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="./" aria-label="Pratdesaba y Castro, inicio">
+        <span class="brand-mark" aria-hidden="true">&amp;</span>
+        <span class="brand-text"><strong>Juan Antonio Pratdesaba</strong><span>Experiencias Patrimoniales Inmersivas</span></span>
+      </a>
+      <nav class="navlinks" aria-label="Navegación principal"><a href="#caso">El caso</a><a href="#formatos">Formatos</a><a href="#metodologia">Método</a></nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titular">
+      <div class="wrap">
+        <span class="eyebrow">Patrimonio corporativo · Investigación histórica &amp; XR</span>
+        <h1 id="titular">El pasado de su sede, <em>vivido en tiempo real.</em></h1>
+        <p class="intro">Unimos investigación histórica de rigor universitario y realidad mixta (Meta Quest) para transformar edificios corporativos emblemáticos en experiencias institucionales únicas.</p>
+        <a class="cta" href="#contacto">Solicitar demostración privada <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <section class="section" id="manifiesto" aria-labelledby="manifiesto-titulo">
+      <div class="wrap manifesto">
+        <h2 id="manifiesto-titulo">El manifiesto</h2>
+        <div class="manifesto-copy">
+          <p>Su edificio alberga décadas de historia. Sin embargo, cuando recibe a un inversor, una autoridad o un candidato, esa historia apenas cabe en un folleto.</p>
+          <p>Unimos archivos históricos y realidad mixta para que sus invitados viajen al origen de su sede sin salir de ella. Cada dato con su fuente. Cada recreación, identificada como tal.</p>
+          <p class="manifesto-closing">Un edificio histórico no es un decorado: es un archivo que se puede recorrer. Las organizaciones con legado no lo explican. <strong>Lo demuestran.</strong></p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="caso" aria-labelledby="caso-titulo">
+      <div class="wrap">
+        <div class="case-head">
+          <div><span class="eyebrow">El Edificio del Tiempo</span><h2 id="caso-titulo">Caso Conceptual: La Centrifugadora (Valencia)</h2></div>
+          <p>Un recorrido en realidad mixta por la evolución arquitectónica e industrial de una nave histórica del Grao convertida hoy en referente tecnológico. Desarrollado sobre fuentes documentales abiertas.</p>
+        </div>
+        <figure>
+          <div class="film">
+            <video id="case-film" controls muted loop playsinline preload="none" poster="https://madeprat.github.io/s2-edificio-del-tiempo/assets/img/1921.jpg" aria-label="Recreación ambiental en movimiento de la época de la electrificación">
+              <source src="https://madeprat.github.io/s2-edificio-del-tiempo/assets/video/1921.mp4" type="video/mp4">
+            </video>
+            <button type="button" class="film-control" id="film-control" aria-label="Reproducir la recreación" hidden>Reproducir</button>
+          </div>
+          <figcaption class="case-caption"><span>Recreación ambiental de 1921, generada con IA. Muestra del prototipo; no es una fotografía ni una filmación histórica.</span><span>WebXR · Meta Quest</span></figcaption>
+        </figure>
+        <div class="case-bottom">
+          <p>Prototipo independiente basado en fuentes abiertas, sin encargo ni vinculación con las empresas mencionadas. Validación final en gafas pendiente.</p>
+          <a class="xr-link" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener noreferrer">Probar maqueta en WebXR <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="formatos" aria-labelledby="formatos-titulo">
+      <div class="wrap">
+        <div class="format-head"><h2 id="formatos-titulo">Tres maneras de convertir su legado en posición</h2><p>Cada edificio y cada organización piden un formato distinto. Estos son los tres con los que empezamos.</p></div>
+        <div class="formats">
+          <article class="format">
+            <span class="roman" aria-label="Formato uno">I</span>
+            <h3>Protocolo VIP y Consejos de Administración</h3>
+            <p class="benefit">La historia de su sede, como declaración de intenciones.</p>
+            <p class="summary">Una visita privada antes de una reunión clave: para delegaciones, inversores y autoridades. Un relato que vincula los orígenes del edificio con la posición de su compañía, conducido por su director histórico o en modo autónomo.</p>
+            <p class="includes"><b>Incluye</b>Investigación documental · guion validado · navegador y Meta Quest · visita guiada y modo recepción · operación de equipos.</p>
+          </article>
+          <article class="format">
+            <span class="roman" aria-label="Formato dos">II</span>
+            <h3>Legado y Cultura Corporativa</h3>
+            <p class="benefit">Que quien llega el primer día entienda dónde pisa.</p>
+            <p class="summary">Una experiencia inmersiva que convierte el patrimonio y los valores de la organización en parte de la acogida. Integrada en su proceso de bienvenida y validada con sus equipos de personas y comunicación.</p>
+            <p class="includes"><b>Incluye</b>Investigación y cronología con fuentes · relato multilingüe · narración profesional y ambientación sonora · integración en la acogida.</p>
+          </article>
+          <article class="format">
+            <span class="roman" aria-label="Formato tres">III</span>
+            <h3>Gemelos Digitales Históricos</h3>
+            <p class="benefit">Su sede central, en cualquier congreso del mundo.</p>
+            <p class="summary">Una reconstrucción histórica de su sede, sus épocas y su relato en Meta Quest, para llevar el patrimonio corporativo a ferias y encuentros internacionales sin mover el edificio.</p>
+            <p class="includes"><b>Incluye</b>Maqueta 3D a partir de documentación autorizada · ambientaciones y subtítulos · renting de equipos · montaje, higiene, carga y acompañamiento.</p>
+          </article>
+        </div>
+        <p class="format-close"><strong>Cada edificio es distinto. Cada propuesta, también.</strong> El alcance se define en una primera conversación y se cotiza a medida.</p>
+      </div>
+    </section>
+    <section class="section" id="metodologia" aria-labelledby="metodologia-titulo">
+      <div class="wrap">
+        <div class="method-head"><h2 id="metodologia-titulo">Del archivo a la experiencia.</h2><p>Tres fases, un mismo estándar: rigor documental, curaduría del relato y precisión en el despliegue tecnológico.</p></div>
+        <div class="phases">
+          <article class="phase"><span class="roman" aria-label="Fase uno">I</span><h3>Investigación y Archivo</h3><p>Archivos, hemerotecas, catálogos y fuentes autorizadas. Documentamos los hechos, identificamos lagunas y distinguimos evidencia de interpretación.</p></article>
+          <article class="phase"><span class="roman" aria-label="Fase dos">II</span><h3>Guionización y Curaduría</h3><p>Construimos el relato, seleccionamos los hitos y validamos con la organización el guion, las fuentes y los límites de lo que puede mostrarse.</p></article>
+          <article class="phase"><span class="roman" aria-label="Fase tres">III</span><h3>Reconstrucción XR y Despliegue</h3><p>Modelamos, ambientamos y desplegamos la experiencia en WebXR. Ajustamos el recorrido al contexto institucional y validamos los dispositivos previstos.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="direccion" aria-labelledby="direccion-titulo">
+      <div class="wrap authority">
+        <figure class="portrait"><img src="juanfoto-web.jpg" width="880" height="1100" alt="Retrato de Juan Antonio Pratdesaba Castro" loading="lazy"></figure>
+        <div class="authority-copy">
+          <h2 id="direccion-titulo">Quién sostiene cada afirmación</h2>
+          <p class="person">Juan Antonio Pratdesaba Castro</p>
+          <p class="role">Dirección histórica · Investigación documental y guionización</p>
+          <p class="bio">Estudiante del Grado en Historia en la Universitat de València, con Matrícula de Honor en el primer curso. Desde 2024 diseña y conduce rutas históricas por la Almoina, la Catedral y las Torres de Serranos y Quart para visitantes internacionales. Dirige la investigación de cada proyecto y distingue los datos documentados de su interpretación histórica.</p>
+          <blockquote>«Un edificio histórico no es solo un lugar de trabajo: es un archivo que se puede recorrer».</blockquote>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="wrap contact">
+        <div><h2 id="contacto-titulo">Solicite una demostración privada.</h2><p class="contact-intro">Conozca el estándar de la experiencia antes de hablar del proyecto de su organización.</p></div>
+        <form id="private-demo" method="post">
+          <div class="fields">
+            <div class="field"><label for="nombre">Nombre</label><input id="nombre" name="name" autocomplete="name" required maxlength="160" placeholder="Nombre y apellidos"></div>
+            <div class="field"><label for="cargo">Cargo</label><input id="cargo" name="role" autocomplete="organization-title" required maxlength="160" placeholder="Su cargo"></div>
+            <div class="field"><label for="empresa">Empresa / Institución</label><input id="empresa" name="organization" autocomplete="organization" required maxlength="180" placeholder="Nombre de la organización"></div>
+            <div class="field"><label for="correo">Email corporativo</label><input id="correo" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="nombre@empresa.es"></div>
+          </div>
+          <div hidden aria-hidden="true"><label>Dejar vacío<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <input type="hidden" name="_subject" value="Demostración privada — Experiencias Patrimoniales Inmersivas">
+          <button type="submit" class="cta" id="form-submit" disabled>Preparar solicitud <span aria-hidden="true">→</span></button>
+          <p class="privacy">Revisamos cada solicitud personalmente. Sin listas de distribución, sin llamadas comerciales.</p>
+          <p class="privacy">Sus datos se utilizan únicamente para responder a esta solicitud.</p>
+          <p class="form-mode" id="form-mode">Envío directo pendiente de activar. Puede preparar un correo con estos datos; no se transmite nada al completar el formulario.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <pre class="draft" id="form-draft" hidden></pre>
+          <div class="form-actions"><a id="open-email" hidden>Abrir correo</a><button type="button" id="copy-email" hidden>Copiar solicitud</button></div>
+          <noscript><p class="privacy">Puede solicitar la demostración escribiendo directamente a <a href="mailto:juanpratcastro@gmail.com">juanpratcastro@gmail.com</a>.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>© 2026 Juan Antonio Pratdesaba Castro</span><div class="footer-links"><a href="./">Pratdesaba &amp; Castro</a><a href="https://www.linkedin.com/in/juanantonio-pratdesaba-castro-41931b438" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div></footer>
+  <script>
+    /* Configure only an authorised, working contact service. */
+    const config={endpoint:"",email:"juanpratcastro@gmail.com",subject:"Demostración privada — Experiencias Patrimoniales Inmersivas"};
+    const form=document.querySelector("#private-demo"),submit=document.querySelector("#form-submit"),mode=document.querySelector("#form-mode"),status=document.querySelector("#form-status"),draft=document.querySelector("#form-draft"),openEmail=document.querySelector("#open-email"),copyEmail=document.querySelector("#copy-email");
+    const configured=/^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(config.endpoint);
+    submit.disabled=false;
+    if(configured){form.action=config.endpoint;submit.textContent="Solicitar demostración privada →";mode.textContent="La solicitud se tramita mediante el servicio de formulario configurado."; }
+    function makeDraft(){const d=new FormData(form);return ["Solicitud de demostración privada","Nombre: "+d.get("name"),"Cargo: "+d.get("role"),"Empresa / Institución: "+d.get("organization"),"Email corporativo: "+d.get("email")].join("\n\n")}
+    function offerDraft(){const body=makeDraft();draft.textContent=body;draft.hidden=false;openEmail.hidden=false;copyEmail.hidden=false;openEmail.href="mailto:"+config.email+"?subject="+encodeURIComponent(config.subject)+"&body="+encodeURIComponent(body)}
+    function clearDraft(){draft.hidden=true;openEmail.hidden=true;copyEmail.hidden=true;status.textContent=""}
+    form.addEventListener("input",clearDraft);
+    form.addEventListener("submit",async e=>{
+      e.preventDefault();if(!form.reportValidity()||form.elements._gotcha.value)return;
+      if(!configured){offerDraft();status.textContent="Borrador preparado. No se ha enviado ninguna solicitud.";return}
+      submit.disabled=true;status.textContent="Enviando solicitud…";
+      try{const response=await fetch(config.endpoint,{method:"POST",body:new FormData(form),headers:{Accept:"application/json"}});if(!response.ok)throw Error("Envío no confirmado");form.reset();clearDraft();status.textContent="Recibido. Le responderemos en un plazo de 48 horas laborables con dos o tres fechas para la demostración privada."}
+      catch{offerDraft();status.textContent="No se ha podido confirmar el envío. Puede conservar el borrador o abrir su correo."}
+      finally{submit.disabled=false}
+    });
+    copyEmail.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(draft.textContent);status.textContent="Solicitud copiada. Todavía no se ha enviado."}catch{status.textContent="Puede seleccionar y copiar el texto del borrador."}});
+    const film=document.querySelector("#case-film"),filmControl=document.querySelector("#film-control");
+    const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)");
+    let pausedByUser=false;
+    function updateFilm(){filmControl.textContent=film.paused?"Reproducir":"Pausar";filmControl.setAttribute("aria-label",film.paused?"Reproducir la recreación":"Pausar la recreación")}
+    filmControl.hidden=false;film.controls=false;
+    film.addEventListener("play",updateFilm);film.addEventListener("pause",updateFilm);film.addEventListener("error",()=>{filmControl.hidden=true;film.controls=true});
+    function tryPlay(){film.play().catch(()=>{updateFilm()})}
+    filmControl.addEventListener("click",()=>{if(film.paused){pausedByUser=false;tryPlay()}else{pausedByUser=true;film.pause()}});
+    if("IntersectionObserver" in window){
+      const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting&&!pausedByUser&&!reduceMotion.matches){tryPlay()}else if(!entry.isIntersecting){film.pause()}}},{threshold:.45});
+      observer.observe(film);
+    }
+    reduceMotion.addEventListener?.("change",e=>{if(e.matches)film.pause()});
+  </script>
+</body>
+</html>
