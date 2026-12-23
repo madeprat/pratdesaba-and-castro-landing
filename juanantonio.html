@@ -9,7 +9,7 @@
   <meta property="og:title" content="Experiencias Patrimoniales Inmersivas · Juan Antonio Pratdesaba">
   <meta property="og:description" content="La historia de su edificio, investigada con rigor y convertida en una experiencia inmersiva.">
   <meta property="og:url" content="https://prat-cas.com/juanantonio.html">
-  <meta property="og:image" content="https://prat-cas.com/epi-demo.jpg">
+  <meta property="og:image" content="https://prat-cas.com/juanfoto-web.jpg">
   <meta property="og:type" content="profile">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F1726'/%3E%3Ctext x='32' y='48' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='48' fill='%23C9A86A'%3E%26%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -260,7 +260,7 @@
     /* Blog y contacto */
     .closing {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       border-top: 1px solid var(--line);
     }
     .closing > div {
@@ -470,28 +470,6 @@
     }
     .addons p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 
-    .demo {
-      display: grid;
-      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-      gap: clamp(28px, 5vw, 64px);
-      align-items: center;
-      padding: clamp(48px, 8vh, 80px) 0;
-      border-top: 1px solid var(--line);
-    }
-    .demo a.shot {
-      display: block;
-      border: 1px solid var(--line);
-      overflow: hidden;
-    }
-    .demo img {
-      display: block;
-      width: 100%;
-      height: auto;
-      transition: transform .8s ease;
-    }
-    .demo a.shot:hover img { transform: scale(1.02); }
-    .demo p { margin: 0 0 18px; color: var(--muted); }
-    .demo h2 { margin-bottom: 16px; }
 
     .langs {
       display: flex;
@@ -514,7 +492,6 @@
       }
       .plan:first-child { border-top: 0; }
       .addons { grid-template-columns: 1fr; }
-      .demo { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -535,7 +512,6 @@
         <div class="rule" aria-hidden="true"></div>
         <p class="statement serif">Todo edificio guarda una historia. La investigo con rigor y la convierto en una experiencia que se puede recorrer.</p>
         <div class="links">
-          <a class="link" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener">Ver la demo</a>
           <a class="link" href="mailto:juanpratcastro@gmail.com?subject=Experiencias%20Patrimoniales%20Inmersivas%20%E2%80%94%20Solicitud%20de%20propuesta">Solicitar una propuesta</a>
           <a class="link" href="https://www.linkedin.com/in/juanantonio-pratdesaba-castro-41931b438" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
@@ -679,19 +655,6 @@
     </div>
   </section>
 
-  <section class="wrap demo" aria-labelledby="demo">
-    <a class="shot" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener" aria-label="Abrir la demo La Centrifugadora">
-      <img src="epi-demo.jpg" width="1208" height="510" alt="Demo La Centrifugadora: maqueta 3D del edificio y ficha del hito de 1905">
-    </a>
-    <div>
-      <span class="eyebrow">Demo</span>
-      <h2 class="serif">La Centrifugadora</h2>
-      <p>Un edificio industrial de principios del siglo XX en el Grao de Valencia, contado en ocho hitos: de la llegada de la electricidad a su vida actual. Funciona en el navegador y en gafas Meta Quest, con tres ventanas flotantes, narración y ambientación de cada época.</p>
-      <p>Proyecto independiente basado en fuentes públicas.</p>
-      <a class="link" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener">Abrir la demo</a>
-    </div>
-  </section>
-
   <section class="wrap">
     <section class="block" aria-labelledby="trayectoria">
       <h2 id="trayectoria" class="serif">Trayectoria</h2>
@@ -733,11 +696,6 @@
   </blockquote>
 
   <section class="wrap closing">
-    <div>
-      <h2 class="serif">Ver la demo</h2>
-      <p>Recorra La Centrifugadora en el navegador o en gafas Meta Quest y descubra cómo podría contarse la historia de su sede.</p>
-      <a class="link" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener">Abrir La Centrifugadora</a>
-    </div>
     <div>
       <h2 class="serif">Hablemos</h2>
       <p>Cuéntenos qué edificio tiene y para qué quiere la experiencia. Le enviaremos una propuesta a medida, con el renting de gafas si lo necesita.</p>
