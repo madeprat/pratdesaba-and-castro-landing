@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es" data-palette="tinta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VestigIA | Experiencias Patrimoniales Inmersivas</title>
+  <meta name="description" content="VestigIA une investigación histórica y realidad mixta para convertir sedes corporativas emblemáticas y patrimonio industrial en experiencias institucionales inmersivas.">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#0F1726">
+  <link rel="canonical" href="https://prat-cas.com/vestigia.html">
+  <meta property="og:title" content="VestigIA · El pasado de su sede, vivido en tiempo real">
+  <meta property="og:description" content="Investigación histórica, curaduría y realidad extendida para el patrimonio corporativo.">
+  <meta property="og:url" content="https://prat-cas.com/vestigia.html">
+  <meta property="og:image" content="https://prat-cas.com/epi-demo.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F1726'/%3E%3Ctext x='32' y='49' text-anchor='middle' font-family='Georgia,serif' font-size='51' fill='%23C9A86A'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"VestigIA · Experiencias Patrimoniales Inmersivas","serviceType":"Investigación histórica, curaduría y experiencias de realidad extendida para patrimonio corporativo","url":"https://prat-cas.com/vestigia.html","provider":{"@type":"Person","name":"Juan Antonio Pratdesaba Castro","url":"https://prat-cas.com/juanantonio.html"},"areaServed":{"@type":"Place","name":"Valencia, España"}}</script>
+  <style>
+    :root,
+    [data-palette="tinta"] {
+      --bg: #0F1726;
+      --light: rgba(201, 168, 106, 0.07);
+      --text: #ECE8DF;
+      --muted: #8F99AA;
+      --accent: #C9A86A;
+      --line: rgba(236, 232, 223, 0.12);
+    }
+    [data-palette="piedra"] {
+      --bg: #13201C;
+      --light: rgba(194, 160, 96, 0.07);
+      --text: #E8E3D6;
+      --muted: #94A199;
+      --accent: #C2A060;
+      --line: rgba(232, 227, 214, 0.12);
+    }
+    [data-palette="travertino"] {
+      --bg: #E4E1DA;
+      --light: rgba(255, 255, 255, 0.55);
+      --text: #1D232B;
+      --muted: #5E646B;
+      --accent: #8A6A3A;
+      --line: rgba(29, 35, 43, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse 70% 40% at 50% 0%, var(--light), transparent 70%) no-repeat,
+        var(--bg);
+      color: var(--text);
+      font-family: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .serif {
+      font-family: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+      font-optical-sizing: auto;
+    }
+
+    a { color: inherit; }
+    a:focus-visible {
+      outline: 1px solid var(--accent);
+      outline-offset: 6px;
+    }
+
+    .wrap {
+      width: min(100% - 32px, 1040px);
+      margin: 0 auto;
+    }
+
+    /* Cabecera */
+    .top {
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 0;
+    }
+    .home {
+      font-style: italic;
+      font-size: 2.6rem;
+      line-height: 1;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Presentación */
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: clamp(40px, 6vw, 88px);
+      align-items: center;
+      padding: clamp(40px, 8vh, 80px) 0 clamp(64px, 10vh, 112px);
+    }
+
+    .portrait {
+      margin: 0;
+      animation: appear 1.4s ease-out both;
+    }
+    .portrait img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: 50% 30%;
+      filter: saturate(0.92);
+    }
+
+    .first {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 1rem;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 0;
+      font-weight: 400;
+      font-size: clamp(4rem, 9vw, 7.4rem);
+      line-height: 0.95;
+      letter-spacing: -0.015em;
+    }
+
+    .role {
+      margin: 22px 0 0;
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+    .role strong {
+      font-weight: 500;
+      color: var(--text);
+    }
+
+    .rule {
+      width: 120px;
+      height: 1px;
+      margin: 32px 0 28px;
+      background: var(--accent);
+      opacity: 0.6;
+      transform-origin: left;
+      animation: draw 1.2s .4s ease-out both;
+    }
+
+    .statement {
+      margin: 0;
+      max-width: 30ch;
+      font-style: italic;
+      font-size: clamp(1.3rem, 2.3vw, 1.7rem);
+      line-height: 1.4;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 32px;
+      margin-top: 36px;
+    }
+    .link {
+      position: relative;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 1px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s ease;
+    }
+    .link:hover::after,
+    .link:focus-visible::after { transform: scaleX(1); }
+
+    /* Secciones */
+    .block {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: clamp(32px, 6vw, 88px);
+      padding: clamp(48px, 8vh, 80px) 0;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0;
+      font-weight: 400;
+      font-size: clamp(2rem, 3.6vw, 2.8rem);
+      line-height: 1.1;
+    }
+
+    .rows {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .rows li {
+      padding: 0 0 26px;
+      margin: 0 0 26px;
+      border-bottom: 1px solid var(--line);
+    }
+    .rows li:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+    .rows h3 {
+      margin: 0 0 6px;
+      font-weight: 400;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+    .rows p {
+      margin: 0;
+      max-width: 58ch;
+      color: var(--muted);
+    }
+
+    .creds {
+      margin: 0;
+      display: grid;
+      grid-template-columns: 11rem 1fr;
+      gap: 0 28px;
+    }
+    .creds dt,
+    .creds dd {
+      margin: 0;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .creds dt {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .creds dt:last-of-type,
+    .creds dd:last-of-type { border-bottom: 0; }
+
+    /* Cita */
+    .quote {
+      margin: 0;
+      padding: clamp(64px, 11vh, 112px) 0;
+      border-top: 1px solid var(--line);
+      text-align: center;
+    }
+    .quote p {
+      margin: 0 auto;
+      max-width: 34ch;
+      font-style: italic;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      line-height: 1.35;
+    }
+
+    /* Blog y contacto */
+    .closing {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 1px solid var(--line);
+    }
+    .closing > div {
+      padding: clamp(48px, 8vh, 80px) clamp(0px, 3vw, 40px) clamp(48px, 8vh, 80px) 0;
+    }
+    .closing > div + div {
+      padding-left: clamp(24px, 4vw, 56px);
+      padding-right: 0;
+      border-left: 1px solid var(--line);
+    }
+    .closing h2 { margin-bottom: 14px; }
+    .closing p {
+      margin: 0 0 22px;
+      max-width: 44ch;
+      color: var(--muted);
+    }
+
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 28px;
+      padding: 28px 16px 28px;
+      border-top: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer a {
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+    footer a:hover,
+    footer a:focus-visible { color: var(--text); }
+
+    @keyframes appear {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes draw {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+
+    @media (max-width: 820px) {
+      .intro {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 36px;
+      }
+      .portrait {
+        width: min(100%, 340px);
+        margin: 0 auto;
+      }
+      .rule {
+        margin-left: auto;
+        margin-right: auto;
+        transform-origin: center;
+      }
+      .statement { margin: 0 auto; }
+      .links { justify-content: center; }
+      .block {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .closing { grid-template-columns: 1fr; }
+      .closing > div,
+      .closing > div + div {
+        padding: 48px 0;
+        border-left: 0;
+      }
+      .closing > div + div { border-top: 1px solid var(--line); }
+    }
+
+    @media (max-width: 520px) {
+      .creds { grid-template-columns: 1fr; }
+      .creds dt {
+        padding-bottom: 2px;
+        border-bottom: 0;
+      }
+      .creds dd { padding-top: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .portrait, .rule { animation: none; }
+      .link::after { transition: none; }
+    }
+  
+    /* Experiencias Patrimoniales Inmersivas */
+    .eyebrow {
+      display: block;
+      margin-bottom: 14px;
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .lead {
+      margin: 0 0 32px;
+      max-width: 56ch;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .lead strong { color: var(--text); font-weight: 500; }
+
+    .steps {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      counter-reset: step;
+    }
+    .steps li {
+      position: relative;
+      padding: 0 0 26px 64px;
+      margin: 0 0 26px;
+      border-bottom: 1px solid var(--line);
+      counter-increment: step;
+    }
+    .steps li:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+    .steps li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 0;
+      top: -2px;
+      font-family: "Bodoni Moda", Georgia, serif;
+      font-style: italic;
+      font-size: 1.7rem;
+      line-height: 1;
+      color: var(--accent);
+    }
+    .steps h3 {
+      margin: 0 0 6px;
+      font-weight: 400;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+    .steps p { margin: 0; max-width: 58ch; color: var(--muted); }
+
+    .offer {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .plan {
+      padding: 36px 28px 40px;
+      border-left: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+    }
+    .plan:first-child { border-left: 0; padding-left: 0; }
+    .plan:last-child { padding-right: 0; }
+    .plan .tier {
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .plan h3 {
+      margin: 10px 0 12px;
+      font-weight: 400;
+      font-size: 1.8rem;
+      line-height: 1.1;
+    }
+    .plan > p { margin: 0 0 18px; color: var(--muted); }
+    .plan ul {
+      margin: 0 0 24px;
+      padding: 0;
+      list-style: none;
+      flex: 1;
+    }
+    .plan li {
+      padding: 9px 0 9px 20px;
+      position: relative;
+      border-top: 1px solid var(--line);
+      font-size: 0.95rem;
+    }
+    .plan li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 1.15em;
+      width: 8px;
+      height: 1px;
+      background: var(--accent);
+    }
+    .plan .price {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .addons {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 48px;
+      margin-top: 8px;
+    }
+    .addons div {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .addons h4 {
+      margin: 0 0 4px;
+      font-weight: 500;
+      font-size: 1rem;
+    }
+    .addons p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+    .demo {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: clamp(28px, 5vw, 64px);
+      align-items: center;
+      padding: clamp(48px, 8vh, 80px) 0;
+      border-top: 1px solid var(--line);
+    }
+    .demo a.shot {
+      display: block;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+    .demo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      transition: transform .8s ease;
+    }
+    .demo a.shot:hover img { transform: scale(1.02); }
+    .demo p { margin: 0 0 18px; color: var(--muted); }
+    .demo h2 { margin-bottom: 16px; }
+
+    .langs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .langs b { color: var(--text); font-weight: 500; }
+
+    @media (max-width: 900px) {
+      .offer { grid-template-columns: 1fr; }
+      .plan, .plan:first-child, .plan:last-child {
+        border-left: 0;
+        padding: 32px 0;
+        border-top: 1px solid var(--line);
+      }
+      .plan:first-child { border-top: 0; }
+      .addons { grid-template-columns: 1fr; }
+      .demo { grid-template-columns: 1fr; }
+    }
+   
+    /* Adaptación de la misma identidad editorial a la marca VestigIA. */
+    :root { --xr: #8ECED4; }
+    html{scroll-behavior:smooth;scroll-padding-top:22px}
+    [hidden]{display:none!important}
+    a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+    .skip{position:absolute;top:-100px;left:8px;z-index:10;background:var(--text);color:var(--bg);padding:10px}
+    .skip:focus{top:8px}
+    .intro{padding-top:clamp(35px,6vh,64px)}
+    .intro .portrait img{object-position:center}
+    .intro figcaption,.film-caption{color:var(--muted);font-size:.77rem;line-height:1.55;margin-top:9px}
+    .brand-name{font-size:clamp(4.05rem,8vw,7.1rem);letter-spacing:-.045em;line-height:.98}
+    .brand-name span{color:var(--xr)}
+    .brand-role{margin:15px 0 0;font-size:.95rem;letter-spacing:.03em;color:var(--muted)}
+    .intro .statement{font-size:clamp(1.65rem,2.9vw,2.2rem);line-height:1.2;max-width:28ch}
+    .intro .explain{margin:20px 0 0;color:var(--muted);max-width:51ch;line-height:1.65}
+    .intro .links{margin-top:27px}
+    .request{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:44px;padding:11px 18px;font:500 .9rem/1.35 "Instrument Sans",Arial,sans-serif;color:var(--accent);background:transparent;text-decoration:none;border:1px solid var(--accent);cursor:pointer;transition:background .2s,color .2s}
+    .request:hover{background:var(--accent);color:var(--bg)}
+    .request:disabled{opacity:.5;cursor:default}
+    .manifesto-copy p{margin:0 0 20px;max-width:58ch;color:var(--muted)}
+    .manifesto-copy p:last-child{margin-bottom:0}
+    .manifesto-copy .manifesto-ending{font-style:italic;font-size:1.38rem;line-height:1.37;color:var(--text)}
+    .manifesto-ending strong{font-weight:400;color:var(--accent)}
+    .case-media{margin:0;min-width:0}
+    .film{position:relative;overflow:hidden;background:#0B111D;border:1px solid var(--line);aspect-ratio:16/9}
+    .film video{display:block;width:100%;height:100%;object-fit:cover}
+    .film-control{position:absolute;bottom:10px;right:10px;min-height:38px;padding:6px 12px;color:var(--text);background:rgba(15,23,38,.89);border:1px solid rgba(236,232,223,.36);font:500 .76rem "Instrument Sans",Arial,sans-serif;cursor:pointer}
+    .film-control:hover{border-color:var(--accent)}
+    .case-media a{display:block;margin-top:8px}
+    .demo .eyebrow{color:var(--accent)}
+    .demo .case-note{font-size:.79rem;line-height:1.55;margin-bottom:19px}
+    .xr-link{color:var(--xr)}
+    .offer-label{padding:0 0 31px}
+    .plan .benefit{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:1.12rem;line-height:1.35;color:var(--text);margin-bottom:14px}
+    .plan .summary{font-size:.96rem;line-height:1.63}
+    .plan .includes{margin:auto 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:.81rem;line-height:1.6;color:var(--muted)}
+    .includes b{display:block;margin-bottom:5px;color:var(--accent);font-weight:500;letter-spacing:.075em;font-size:.72rem;text-transform:uppercase}
+    .formats-close{margin:24px 0 0;color:var(--muted);font-size:.96rem}
+    .formats-close strong{color:var(--text);font-weight:500}
+    .format-block{padding:clamp(48px,8vh,80px) 0;border-top:1px solid var(--line)}
+    .format-heading{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,88px);align-items:end;margin-bottom:31px}
+    .format-heading p{margin:0;max-width:56ch;color:var(--muted)}
+    .steps li::before{content:counter(step,upper-roman)}
+    .steps li{padding-left:56px}
+    .authority-photo{margin:24px 0 0;width:min(180px,100%);overflow:hidden}
+    .authority-photo img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
+    .authority .name{margin:0 0 7px;font-size:clamp(1.5rem,2.7vw,2.15rem);font-weight:400;line-height:1.18}
+    .authority .role-label{margin:0 0 18px;font-size:.8rem;color:var(--accent)}
+    .authority .bio{margin:0 0 17px;color:var(--muted);max-width:58ch}
+    .authority blockquote{margin:22px 0;font-style:italic;font-size:1.22rem;line-height:1.4;padding-left:16px;border-left:1px solid var(--accent)}
+    .contact .contact-intro{margin:15px 0 0;color:var(--muted);max-width:40ch}
+    .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 15px}
+    .field{display:flex;flex-direction:column;gap:6px;min-width:0}
+    .field label{font-size:.84rem;color:var(--text)}
+    .field input{width:100%;min-width:0;background:rgba(255,255,255,.025);border:1px solid rgba(236,232,223,.27);border-radius:0;color:var(--text);font:400 .95rem "Instrument Sans",Arial,sans-serif;padding:12px;min-height:46px}
+    .field input:focus{border-color:var(--accent)}
+    .field input::placeholder{color:var(--muted);opacity:.88}
+    .contact .request{margin-top:23px}
+    .privacy,.form-mode{font-size:.79rem;color:var(--muted);margin:14px 0 0;line-height:1.6}
+    .form-mode{color:var(--accent)}
+    .form-status{margin:13px 0 0;font-size:.87rem;color:var(--text)}
+    .form-status:empty{display:none}
+    .draft{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid var(--line);padding:12px;font:400 .86rem/1.6 "Instrument Sans",Arial,sans-serif;color:var(--text)}
+    .form-actions{display:flex;gap:24px;flex-wrap:wrap}
+    .form-actions button,.form-actions a{background:transparent;color:var(--accent);font:500 .88rem "Instrument Sans",Arial,sans-serif;cursor:pointer;border:0;border-bottom:1px solid var(--accent);text-decoration:none;padding:4px 0}
+    @media(max-width:900px){.format-heading{grid-template-columns:1fr;gap:14px}.plan .includes{padding-top:13px}.plan .summary{max-width:59ch}}
+    @media(max-width:820px){.intro .explain{margin-inline:auto}.intro .portrait{width:min(100%,390px)}.intro .portrait img{aspect-ratio:4/3}.brand-name{font-size:clamp(3.9rem,11vw,6.6rem)}.authority-photo{width:min(155px,100%);margin-top:22px}.authority{gap:20px}}
+    @media(max-width:520px){.fields{grid-template-columns:1fr}.steps li{padding-left:44px}.intro .portrait img{aspect-ratio:4/3}.contact .request{width:100%}.format-close{font-size:.89rem}.intro .role{font-size:.91rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.request{transition:none}}
+  
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="top">
+    <a class="home serif" href="./" aria-label="Volver a Pratdesaba y Castro">&amp;</a>
+  </header>
+  <main class="wrap" id="contenido">
+    <section class="intro" aria-labelledby="titular">
+      <figure class="portrait">
+        <img src="https://madeprat.github.io/s2-edificio-del-tiempo/assets/img/1905.jpg" alt="Recreación conceptual de una central eléctrica industrial a principios del siglo XX" fetchpriority="high">
+        <figcaption>Recreación de época · Valencia industrial, 1905. Imagen generada con IA.</figcaption>
+      </figure>
+      <div>
+        <span class="first">Patrimonio corporativo</span>
+        <h1 class="serif brand-name" id="titular">Vestig<span>IA</span></h1>
+        <p class="brand-role">Experiencias Patrimoniales Inmersivas</p>
+        <div class="rule" aria-hidden="true"></div>
+        <p class="statement serif">El pasado de su sede, vivido en tiempo real.</p>
+        <p class="explain">Unimos investigación histórica de rigor universitario y realidad mixta (Meta Quest) para transformar edificios corporativos emblemáticos en experiencias institucionales únicas.</p>
+        <div class="links"><a class="request" href="#contacto">Solicitar demostración privada <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+    <section class="block" id="manifiesto" aria-labelledby="manifiesto-titulo">
+      <h2 class="serif" id="manifiesto-titulo">El manifiesto</h2>
+      <div class="manifesto-copy">
+        <p>Su edificio alberga décadas de historia. Sin embargo, cuando recibe a un inversor, una autoridad o un candidato, esa historia apenas cabe en un folleto.</p>
+        <p>Unimos archivos históricos y realidad mixta para que sus invitados viajen al origen de su sede sin salir de ella. Cada dato con su fuente. Cada recreación, identificada como tal.</p>
+        <p class="serif manifesto-ending">Un edificio histórico no es un decorado: es un archivo que se puede recorrer. Las organizaciones con legado no lo explican. <strong>Lo demuestran.</strong></p>
+      </div>
+    </section>
+    <section class="demo" id="caso" aria-labelledby="caso-titulo">
+      <figure class="case-media">
+        <div class="film">
+          <video id="case-film" controls muted loop playsinline preload="none" poster="https://madeprat.github.io/s2-edificio-del-tiempo/assets/img/1921.jpg" aria-label="Recreación ambiental de una central eléctrica de 1921">
+            <source src="https://madeprat.github.io/s2-edificio-del-tiempo/assets/video/1921.mp4" type="video/mp4">
+          </video>
+          <button type="button" class="film-control" id="film-control" aria-label="Reproducir la recreación" hidden>Reproducir</button>
+        </div>
+        <figcaption class="film-caption">Recreación ambiental de 1921, generada con IA. Muestra del prototipo; no es una fotografía ni una filmación histórica.</figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow">El Edificio del Tiempo</span>
+        <h2 class="serif" id="caso-titulo">Caso conceptual: La Centrifugadora (Valencia)</h2>
+        <p>Un recorrido en realidad mixta por la evolución arquitectónica e industrial de una nave histórica del Grao convertida hoy en referente tecnológico. Desarrollado sobre fuentes documentales abiertas.</p>
+        <p class="case-note">Prototipo independiente, sin encargo ni vinculación con las empresas mencionadas. Validación final en gafas pendiente.</p>
+        <a class="link xr-link" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener noreferrer">Probar maqueta en WebXR <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <section class="format-block" id="formatos" aria-labelledby="formatos-titulo">
+      <div class="format-heading"><h2 class="serif" id="formatos-titulo">Tres maneras de convertir su legado en posición</h2><p>Cada edificio y cada organización piden un formato distinto. Estos son los tres con los que empezamos.</p></div>
+      <div class="offer">
+        <article class="plan">
+            <span class="tier" aria-label="Formato uno">I</span>
+            <h3 class="serif">Protocolo VIP y Consejos de Administración</h3>
+            <p class="benefit">La historia de su sede, como declaración de intenciones.</p>
+            <p class="summary">Una visita privada antes de una reunión clave: para delegaciones, inversores y autoridades. Un relato que vincula los orígenes del edificio con la posición de su compañía, conducido por su director histórico o en modo autónomo.</p>
+            <p class="includes"><b>Incluye</b>Investigación documental · guion validado · navegador y Meta Quest · visita guiada y modo recepción · operación de equipos.</p>
+          </article>
+<article class="plan">
+            <span class="tier" aria-label="Formato dos">II</span>
+            <h3 class="serif">Legado y Cultura Corporativa</h3>
+            <p class="benefit">Que quien llega el primer día entienda dónde pisa.</p>
+            <p class="summary">Una experiencia inmersiva que convierte el patrimonio y los valores de la organización en parte de la acogida. Integrada en su proceso de bienvenida y validada con sus equipos de personas y comunicación.</p>
+            <p class="includes"><b>Incluye</b>Investigación y cronología con fuentes · relato multilingüe · narración profesional y ambientación sonora · integración en la acogida.</p>
+          </article>
+<article class="plan">
+            <span class="tier" aria-label="Formato tres">III</span>
+            <h3 class="serif">Gemelos Digitales Históricos</h3>
+            <p class="benefit">Su sede central, en cualquier congreso del mundo.</p>
+            <p class="summary">Una reconstrucción histórica de su sede, sus épocas y su relato en Meta Quest, para llevar el patrimonio corporativo a ferias y encuentros internacionales sin mover el edificio.</p>
+            <p class="includes"><b>Incluye</b>Maqueta 3D a partir de documentación autorizada · ambientaciones y subtítulos · renting de equipos · montaje, higiene, carga y acompañamiento.</p>
+          </article>
+      </div>
+      <p class="formats-close"><strong>Cada edificio es distinto. Cada propuesta, también.</strong> El alcance se define en una primera conversación y se cotiza a medida.</p>
+    </section>
+    <section class="block" id="metodologia" aria-labelledby="metodologia-titulo">
+      <div><h2 class="serif" id="metodologia-titulo">Del archivo a la experiencia</h2><p class="lead" style="margin-top:16px;font-size:.95rem">Tres fases, un mismo estándar: rigor documental, curaduría del relato y precisión en el despliegue tecnológico.</p></div>
+      <ol class="steps"><li><h3 class="serif">Investigación y Archivo</h3><p>Archivos, hemerotecas, catálogos y fuentes autorizadas. Documentamos los hechos, identificamos lagunas y distinguimos evidencia de interpretación.</p></li>
+<li><h3 class="serif">Guionización y Curaduría</h3><p>Construimos el relato, seleccionamos los hitos y validamos con la organización el guion, las fuentes y los límites de lo que puede mostrarse.</p></li>
+<li><h3 class="serif">Reconstrucción XR y Despliegue</h3><p>Modelamos, ambientamos y desplegamos la experiencia en WebXR. Ajustamos el recorrido al contexto institucional y validamos los dispositivos previstos.</p></li></ol>
+    </section>
+    <section class="block authority" id="direccion" aria-labelledby="direccion-titulo">
+      <div>
+        <h2 class="serif" id="direccion-titulo">Quién sostiene cada afirmación</h2>
+        <figure class="authority-photo"><img src="juanfoto-web.jpg" width="880" height="1100" alt="Retrato de Juan Antonio Pratdesaba Castro" loading="lazy"></figure>
+      </div>
+      <div>
+        <h3 class="serif name">Juan Antonio Pratdesaba Castro</h3>
+        <p class="role-label">Fundador y director histórico · Investigación y guionización</p>
+        <p class="bio">Estudiante del Grado en Historia en la Universitat de València, con Matrícula de Honor en el primer curso. Desde 2024 diseña y conduce rutas históricas por la Almoina, la Catedral y las Torres de Serranos y Quart para visitantes internacionales.</p>
+        <p class="bio">Dirige la investigación de cada proyecto y distingue los datos documentados de su interpretación histórica.</p>
+        <blockquote class="serif">«Un edificio histórico no es solo un lugar de trabajo: es un archivo que se puede recorrer».</blockquote>
+        <a class="link" href="juanantonio.html">Conocer a Juan Antonio <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <section class="block contact" id="contacto" aria-labelledby="contacto-titulo">
+      <div><h2 class="serif" id="contacto-titulo">Solicite una demostración privada</h2><p class="contact-intro">Conozca el estándar de la experiencia antes de hablar del proyecto de su organización.</p></div>
+      <form id="private-demo" method="post">
+          <div class="fields">
+            <div class="field"><label for="nombre">Nombre</label><input id="nombre" name="name" autocomplete="name" required maxlength="160" placeholder="Nombre y apellidos"></div>
+            <div class="field"><label for="cargo">Cargo</label><input id="cargo" name="role" autocomplete="organization-title" required maxlength="160" placeholder="Su cargo"></div>
+            <div class="field"><label for="empresa">Empresa / Institución</label><input id="empresa" name="organization" autocomplete="organization" required maxlength="180" placeholder="Nombre de la organización"></div>
+            <div class="field"><label for="correo">Email corporativo</label><input id="correo" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="nombre@empresa.es"></div>
+          </div>
+          <div hidden aria-hidden="true"><label>Dejar vacío<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+          <input type="hidden" name="_subject" value="Demostración privada — VestigIA">
+          <button type="submit" class="request" id="form-submit" disabled>Preparar solicitud <span aria-hidden="true">→</span></button>
+          <p class="privacy">Revisamos cada solicitud personalmente. Sin listas de distribución, sin llamadas comerciales.</p>
+          <p class="privacy">Sus datos se utilizan únicamente para responder a esta solicitud.</p>
+          <p class="form-mode" id="form-mode">Envío directo pendiente de activar. Puede preparar un correo con estos datos; no se transmite nada al completar el formulario.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <pre class="draft" id="form-draft" hidden></pre>
+          <div class="form-actions"><a id="open-email" hidden>Abrir correo</a><button type="button" id="copy-email" hidden>Copiar solicitud</button></div>
+          <noscript><p class="privacy">Puede solicitar la demostración escribiendo directamente a <a href="mailto:juanpratcastro@gmail.com">juanpratcastro@gmail.com</a>.</p></noscript>
+        </form>
+    </section>
+  </main>
+  <footer>
+    <span>© 2026 VestigIA</span>
+    <a href="./">Pratdesaba &amp; Castro</a>
+    <a href="juanantonio.html">Juan Antonio Pratdesaba Castro</a>
+  </footer>
+  <script>
+    /* Configure only an authorised, working contact service. */
+    const config={endpoint:"",email:"juanpratcastro@gmail.com",subject:"Demostración privada — VestigIA"};
+    const form=document.querySelector("#private-demo"),submit=document.querySelector("#form-submit"),mode=document.querySelector("#form-mode"),status=document.querySelector("#form-status"),draft=document.querySelector("#form-draft"),openEmail=document.querySelector("#open-email"),copyEmail=document.querySelector("#copy-email");
+    const configured=/^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(config.endpoint);
+    submit.disabled=false;
+    if(configured){form.action=config.endpoint;submit.textContent="Solicitar demostración privada →";mode.textContent="La solicitud se tramita mediante el servicio de formulario configurado."; }
+    function makeDraft(){const d=new FormData(form);return ["Solicitud de demostración privada","Nombre: "+d.get("name"),"Cargo: "+d.get("role"),"Empresa / Institución: "+d.get("organization"),"Email corporativo: "+d.get("email")].join("\n\n")}
+    function offerDraft(){const body=makeDraft();draft.textContent=body;draft.hidden=false;openEmail.hidden=false;copyEmail.hidden=false;openEmail.href="mailto:"+config.email+"?subject="+encodeURIComponent(config.subject)+"&body="+encodeURIComponent(body)}
+    function clearDraft(){draft.hidden=true;openEmail.hidden=true;copyEmail.hidden=true;status.textContent=""}
+    form.addEventListener("input",clearDraft);
+    form.addEventListener("submit",async e=>{
+      e.preventDefault();if(!form.reportValidity()||form.elements._gotcha.value)return;
+      if(!configured){offerDraft();status.textContent="Borrador preparado. No se ha enviado ninguna solicitud.";return}
+      submit.disabled=true;status.textContent="Enviando solicitud…";
+      try{const response=await fetch(config.endpoint,{method:"POST",body:new FormData(form),headers:{Accept:"application/json"}});if(!response.ok)throw Error("Envío no confirmado");form.reset();clearDraft();status.textContent="Recibido. Le responderemos en un plazo de 48 horas laborables con dos o tres fechas para la demostración privada."}
+      catch{offerDraft();status.textContent="No se ha podido confirmar el envío. Puede conservar el borrador o abrir su correo."}
+      finally{submit.disabled=false}
+    });
+    copyEmail.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(draft.textContent);status.textContent="Solicitud copiada. Todavía no se ha enviado."}catch{status.textContent="Puede seleccionar y copiar el texto del borrador."}});
+    const film=document.querySelector("#case-film"),filmControl=document.querySelector("#film-control");
+    const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)");
+    let pausedByUser=false;
+    function updateFilm(){filmControl.textContent=film.paused?"Reproducir":"Pausar";filmControl.setAttribute("aria-label",film.paused?"Reproducir la recreación":"Pausar la recreación")}
+    filmControl.hidden=false;film.controls=false;
+    film.addEventListener("play",updateFilm);film.addEventListener("pause",updateFilm);film.addEventListener("error",()=>{filmControl.hidden=true;film.controls=true});
+    function tryPlay(){film.play().catch(()=>{updateFilm()})}
+    filmControl.addEventListener("click",()=>{if(film.paused){pausedByUser=false;tryPlay()}else{pausedByUser=true;film.pause()}});
+    if("IntersectionObserver" in window){
+      const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting&&!pausedByUser&&!reduceMotion.matches){tryPlay()}else if(!entry.isIntersecting){film.pause()}}},{threshold:.45});
+      observer.observe(film);
+    }
+    reduceMotion.addEventListener?.("change",e=>{if(e.matches)film.pause()});
+  </script>
+</body>
+</html>
