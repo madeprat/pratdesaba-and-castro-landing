@@ -11,7 +11,7 @@
   <meta property="og:title" content="VestigIA · El pasado de su sede, vivido en tiempo real">
   <meta property="og:description" content="Investigación histórica, curaduría y realidad extendida para el patrimonio corporativo.">
   <meta property="og:url" content="https://prat-cas.com/vestigia.html">
-  <meta property="og:image" content="https://prat-cas.com/epi-demo.jpg">
+  <meta property="og:image" content="https://prat-cas.com/vestigia-og.jpg">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F1726'/%3E%3Ctext x='32' y='49' text-anchor='middle' font-family='Georgia,serif' font-size='51' fill='%23C9A86A'%3EV%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -544,10 +544,6 @@
     .manifesto-copy .manifesto-ending{font-style:italic;font-size:1.38rem;line-height:1.37;color:var(--text)}
     .manifesto-ending strong{font-weight:400;color:var(--accent)}
     .case-media{margin:0;min-width:0}
-    .film{position:relative;overflow:hidden;background:#0B111D;border:1px solid var(--line);aspect-ratio:16/9}
-    .film video{display:block;width:100%;height:100%;object-fit:cover}
-    .film-control{position:absolute;bottom:10px;right:10px;min-height:38px;padding:6px 12px;color:var(--text);background:rgba(15,23,38,.89);border:1px solid rgba(236,232,223,.36);font:500 .76rem "Instrument Sans",Arial,sans-serif;cursor:pointer}
-    .film-control:hover{border-color:var(--accent)}
     .case-media a{display:block;margin-top:8px}
     .demo .eyebrow{color:var(--accent)}
     .demo .case-note{font-size:.79rem;line-height:1.55;margin-bottom:19px}
@@ -600,8 +596,8 @@
   <main class="wrap" id="contenido">
     <section class="intro" aria-labelledby="titular">
       <figure class="portrait">
-        <img src="https://madeprat.github.io/s2-edificio-del-tiempo/assets/img/1905.jpg" alt="Recreación conceptual de una central eléctrica industrial a principios del siglo XX" fetchpriority="high">
-        <figcaption>Recreación de época · Valencia industrial, 1905. Imagen generada con IA.</figcaption>
+        <img src="vestigia-valencia.jpg" alt="Recreación de una calle de Valencia junto a la catedral, a principios del siglo XX" fetchpriority="high">
+        <figcaption>Recreación de época · Valencia, principios del siglo XX. Imagen generada con IA.</figcaption>
       </figure>
       <div>
         <span class="first">Patrimonio corporativo</span>
@@ -619,24 +615,6 @@
         <p>Su edificio alberga décadas de historia. Sin embargo, cuando recibe a un inversor, una autoridad o un candidato, esa historia apenas cabe en un folleto.</p>
         <p>Unimos archivos históricos y realidad mixta para que sus invitados viajen al origen de su sede sin salir de ella. Cada dato con su fuente. Cada recreación, identificada como tal.</p>
         <p class="serif manifesto-ending">Un edificio histórico no es un decorado: es un archivo que se puede recorrer. Las organizaciones con legado no lo explican. <strong>Lo demuestran.</strong></p>
-      </div>
-    </section>
-    <section class="demo" id="caso" aria-labelledby="caso-titulo">
-      <figure class="case-media">
-        <div class="film">
-          <video id="case-film" controls muted loop playsinline preload="none" poster="https://madeprat.github.io/s2-edificio-del-tiempo/assets/img/1921.jpg" aria-label="Recreación ambiental de una central eléctrica de 1921">
-            <source src="https://madeprat.github.io/s2-edificio-del-tiempo/assets/video/1921.mp4" type="video/mp4">
-          </video>
-          <button type="button" class="film-control" id="film-control" aria-label="Reproducir la recreación" hidden>Reproducir</button>
-        </div>
-        <figcaption class="film-caption">Recreación ambiental de 1921, generada con IA. Muestra del prototipo; no es una fotografía ni una filmación histórica.</figcaption>
-      </figure>
-      <div>
-        <span class="eyebrow">El Edificio del Tiempo</span>
-        <h2 class="serif" id="caso-titulo">Caso conceptual: La Centrifugadora (Valencia)</h2>
-        <p>Un recorrido en realidad mixta por la evolución arquitectónica e industrial de una nave histórica del Grao convertida hoy en referente tecnológico. Desarrollado sobre fuentes documentales abiertas.</p>
-        <p class="case-note">Prototipo independiente, sin encargo ni vinculación con las empresas mencionadas. Validación final en gafas pendiente.</p>
-        <a class="link xr-link" href="https://madeprat.github.io/s2-edificio-del-tiempo/" target="_blank" rel="noopener noreferrer">Probar maqueta en WebXR <span aria-hidden="true">→</span></a>
       </div>
     </section>
     <section class="format-block" id="formatos" aria-labelledby="formatos-titulo">
@@ -733,19 +711,6 @@
       finally{submit.disabled=false}
     });
     copyEmail.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(draft.textContent);status.textContent="Solicitud copiada. Todavía no se ha enviado."}catch{status.textContent="Puede seleccionar y copiar el texto del borrador."}});
-    const film=document.querySelector("#case-film"),filmControl=document.querySelector("#film-control");
-    const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)");
-    let pausedByUser=false;
-    function updateFilm(){filmControl.textContent=film.paused?"Reproducir":"Pausar";filmControl.setAttribute("aria-label",film.paused?"Reproducir la recreación":"Pausar la recreación")}
-    filmControl.hidden=false;film.controls=false;
-    film.addEventListener("play",updateFilm);film.addEventListener("pause",updateFilm);film.addEventListener("error",()=>{filmControl.hidden=true;film.controls=true});
-    function tryPlay(){film.play().catch(()=>{updateFilm()})}
-    filmControl.addEventListener("click",()=>{if(film.paused){pausedByUser=false;tryPlay()}else{pausedByUser=true;film.pause()}});
-    if("IntersectionObserver" in window){
-      const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting&&!pausedByUser&&!reduceMotion.matches){tryPlay()}else if(!entry.isIntersecting){film.pause()}}},{threshold:.45});
-      observer.observe(film);
-    }
-    reduceMotion.addEventListener?.("change",e=>{if(e.matches)film.pause()});
   </script>
 </body>
 </html>
